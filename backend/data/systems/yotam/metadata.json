@@ -1,0 +1,14 @@
+{
+  "system_id": "yotam",
+  "name_he": "יותם",
+  "name_en": "Yotam",
+  "description_he": "מערכת לניהול ספקים ורכש ממשלתי",
+  "status": "active",
+  "user_types": ["משרד", "ספק"],
+  "escalation_contacts": {
+    "technical": "מנהל טכני - מוקד יותם",
+    "business": "מנהל מוצר יותם",
+    "urgent": "מוקד חירום רכש"
+  },
+  "tabs": ["overview", "faults", "login"]
+}

@@ -1,0 +1,447 @@
+﻿(אל תשנה) פנייה | (אל תשנה) בדיקת סיכום של שורה | (אל תשנה) השתנה ב: | כותרת | מספר פנייה | לקוח | פונה | סוג | מקור פניה | אחראי | מועד פתיחת הפנייה | תיאור מפורט | מהות פנייה | מוצר
+=== YOTAM TICKETS SAMPLE (first 20 rows) ===
+---
+Category: נציבות שירות המדינה
+Subject: קבלת רשימת מורשים לביצוע בבקרת גישה
+Body: שלום רב,
+
+לצורך בקרת גישה למורשי מערכת מנכ"ל ו-RA.
+אשמח לקבל רשימת מורשי גישה.
+
+תודה מראש!
+---
+Category: מערך הדיגיטל הלאומי
+Subject: גישה למערכת מנכ"ל לצורך תפקידי כמנהל שותפות
+Body: אשמח להרשאות למערכת כפי שיש לתהילה כהן תמים לצורך תפקידי כמנהל שותפויות 
+
+הפרטים שלי :
+
+רואי רוזנבלט
+תז: 314970682
+roeir@digital.gov.il
+0545885747
+
+---
+Category: מערך הדיגיטל הלאומי
+Subject: מחיקת משתמש טל
+Body: 025430240	טל	קורגן בן אלי	
+
+0528315755
+
+___________
+לבקשת שרו קרהואסר 
+---
+Category: רשות המיסים - מכס ומע"מ
+Subject: RE: הנפקת כרטיס זמני
+Body: שלום רב,
+בהמשך לשיחה טלפונית עמכם מצרפת את התקלה
+כרטיס זמני מספר 902181584 משוייך לעובד רועי אליאן ת.ז 039789284 (שכח את הקוד הסודי)
+לכן ניסיתי להנפיק אותו מחדש ללא הצלחה
+מראה תקלה ולא ניתן לבטל שיוך או להנפיק מחדש
+
+---
+Category: מערך הדיגיטל הלאומי
+Subject: אישור לאלרו
+Body: Pending password access request
+Dear, Sir or Madam 
+A password access request is pending your approval. 
+Requester details
+Requester name: Zamir
+Requester user: Amir.Zamir.Police.alero
+Requester email: amirz@police.gov.il
+Requester phone: +972549797735
+Account details
+Account name: Root\Operating System-VMWareMGMT-Alero-DualControl-Alero-MGMT-vmamirz
+Safe: Police - Amir Zamir
+Device User Name: vm\amirz
+Device Address: Alero-MGMT
+Request details
+Issued on: 31/12/2025 08:48:29
+Request Id: 496
+Request start date: 31/12/2025 08:30:00
+Request end date: 31/12/2025 13:30:00
+Request type: Single
+Reason: (ConnectionClient=PSM-MGMT) SQL
+Ticketing System: N/A
+Ticket ID: N/A
+To review the request, click the following link
+Thanks 
+
+---
+Category: מערך הדיגיטל הלאומי
+Subject: אישור לאלרו
+Body: Pending password access request
+Dear, Sir or Madam 
+A password access request is pending your approval. 
+Requester details
+Requester name: Oz Cohen
+Requester user: Elad.Oz-Cohen.Matrix.alero
+Requester email: eladoc@matrix.co.il
+Requester phone: +972542121084
+Account details
+Account name: Root\Operating System-VMWareMGMT-Alero-DualControl-Alero - MGMT-vmeladoc
+Safe: Matrix - Elad Oz Cohen
+Device User Name: vm\eladoc
+Device Address: Alero - MGMT
+Request details
+Issued on: 31/12/2025 08:11:24
+Request Id: 74
+Request start date: 31/12/2025 08:00:00
+Request end date: 31/12/2025 19:00:00
+Request type: Multi
+Reason: (ConnectionClient=PSM-MGMT) working
+Ticketing System: N/A
+Ticket ID: N/A
+To review the request, click the following link
+Thanks 
+
+---
+Category: הנהלת בתי המשפט
+Subject: תקלה בהנפקת כרטיס לעובדת במערכת ההנפקה
+Body: שלום ,
+מנסה להנפיק כרטיס חדש לעובדת אביבה אבוקסיס ת.ז 016389447 ללא הצלחה
+ 
+
+
+
+
+ 
+
+---
+Category: בית חולים וולפסון - המרכז הרפואי ע"ש א. וולפסון
+Subject: תקלה בהנפקת כרטיס זמני במערכת ההנפקה
+Body: שלום רב
+
+זו שגיאה שאני מקבל בניסיון להנפיק כרטיס זמני מסויים. מצו"ב קובץ לוג 8133. 
+
+מתקבלת הודעת השגיאה הבאה:
+
+כרטיס אינו מוגדר כזמני.
+
+פרטי העובדת עליה רוצים להנפיק כרטיס זמני:
+
+שם: אלאא דראושה.
+מס' תעודת זהות: 319152955
+
+ 
+
+ בברכה,
+אביעזר מור יוסף
+מנהל ענף מערכות מידע
+מערכות מידע ותקשוב
+טלפון     | 03-5028373 
+מס' טלפון נייד: 0547702344
+
+
+ 
+
+
+---
+Category: בית חולים וולפסון - המרכז הרפואי ע"ש א. וולפסון
+Subject: תקלה בהנפקת כרטיס זמני במערכת ההנפקה
+Body: שלום רב
+
+זו שגיאה שאני מקבל בניסיון להנפיק כרטיס זמני מסויים. מצו"ב קובץ לוג 9710
+
+מתקבלת הודעת השגיאה הבאה:
+
+חלה תקלה בייבוא הנתונים.
+
+פרטי העובדת עליה רוצים להנפיק כרטיס זמני:
+
+שם: אנג'לה אלמלך
+מס' תעודת זהות: 314199977
+
+ 
+
+ בברכה,
+אביעזר מור יוסף
+מנהל ענף מערכות מידע
+מערכות מידע ותקשוב
+טלפון     | 03-5028373 
+מס' טלפון נייד: 0547702344
+ 
+
+
+ 
+
+
+---
+Category: בית חולים וולפסון - המרכז הרפואי ע"ש א. וולפסון
+Subject: תקלה בהנפקת כרטיס זמני במערכת ההנפקה
+Body: שלום רב
+
+זו שגיאה שאני מקבל בניסיון להנפיק כרטיס זמני מסויים. מצו"ב קובץ לוג 3007
+
+אני מקבל את הודעת השגיאה הבאה:
+
+אין לך הרשאה לביצוע פעולה זו.
+
+פרטי העובד שעליו רוצים להנפיק כרטיס זמני:
+
+שם העובדת: אנה ניקולוב
+מס' תעודת זהות: 323768143
+
+
+
+ 
+
+ בברכה,
+אביעזר מור יוסף
+מנהל ענף מערכות מידע
+מערכות מידע ותקשוב
+טלפון     | 03-5028373 
+מס' טלפון נייד: 0547702344
+ 
+
+
+ 
+
+---
+Category: מערך הדיגיטל הלאומי
+Subject: אישור לאלרו
+Body: Pending password access request
+Dear, Sir or Madam 
+A password access request is pending your approval. 
+Requester details
+Requester name: Gammer
+Requester user: Eitan.Gammer.Ness-tech.alero
+Requester email: eitan.gammer@ness-tech.co.il
+Requester phone: +972544861617
+Account details
+Account name: Root\Operating System-VMWareMGMT-Alero-DualControl-Alero-MGMT-vmeitang
+Safe: Ness-tech - Eitan Gammer
+Device User Name: vm\eitang
+Device Address: Alero-MGMT
+Request details
+Issued on: 30/12/2025 15:34:14
+Request Id: 277
+Request start date: 30/12/2025 15:30:00
+Request end date: 30/12/2025 23:30:00
+Request type: Multi
+Reason: (ConnectionClient=PSM-MGMT) כניסה לשרתים
+Ticketing System: N/A
+Ticket ID: N/A
+To review the request, click the following link
+Thanks 
+
+---
+Category: מערך הדיגיטל הלאומי
+Subject: אישור לאלרו
+Body: Pending password access request
+Dear, Sir or Madam 
+A password access request is pending your approval. 
+Requester details
+Requester name: Haimovich
+Requester user: Shimrit.Haimovich.BOI.alero
+Requester email: shimrith@matrix.co.il
+Requester phone: +972505722901
+Account details
+Account name: Root\Operating System-VMWareMGMT-Alero-DualControl-Alero - MGMT-vmshimrith
+Safe: BOI - Shimrit Haimovich
+Device User Name: vm\shimrith
+Device Address: Alero - MGMT
+Request details
+Issued on: 30/12/2025 15:32:08
+Request Id: 1
+Request start date: 30/12/2025 15:30:00
+Request end date: 30/12/2025 18:00:00
+Request type: Multi
+Reason: (ConnectionClient=PSM-MGMT) test
+Ticketing System: N/A
+Ticket ID: N/A
+To review the request, click the following link
+Thanks 
+
+---
+Category: מערך הדיגיטל הלאומי
+Subject: אישור לאלרו
+Body: Pending password access request
+Dear, Sir or Madam 
+A password access request is pending your approval. 
+Requester details
+Requester name: Kariti
+Requester user: Moshe.Kariti.Ideo-digital.alero
+Requester email: Moshe.Kariti@ideo-digital.com
+Requester phone: +972542086404
+Account details
+Account name: Root\Operating System-VMWareMGMT-Alero-DualControl-Alero - MGMT-vmmoshek
+Safe: Ideo-digital - Moshe Kariti
+Device User Name: vm\moshek
+Device Address: Alero - MGMT
+Request details
+Issued on: 30/12/2025 15:05:41
+Request Id: 105
+Request start date: 30/12/2025 15:00:00
+Request end date: 30/12/2025 15:30:00
+Request type: Single
+Reason: (ConnectionClient=PSM-MGMT) work
+Ticketing System: N/A
+Ticket ID: N/A
+To review the request, click the following link
+Thanks 
+
+---
+Category: מערך הדיגיטל הלאומי
+Subject: הרשאות גישה וניהול לשרתים באלרו
+Body: הי, 
+
+הוספנו גישה באלרו לאינטגרטור של בולוורקס Igor Bezverhi
+תצרו לו בבקשה משתמש בVCENTER ותנו לו הרשאות על מכונות האלה:
+
+Goa-mng                          192.168.189.29
+Goa-logs                           192.168.189.46
+AMI_MFT_OP_CORE1   192.168.189.8
+AMI_MFT_OP_CORE2   192.168.189.2
+AMI_MFT_OP_CORE3   192.168.189.3
+AMI_MFT_OP_CORE4   192.168.189.4
+            
+AMI__OP_DB1              192.168.189.5
+AMI__OP_DB2              192.168.189.6
+AMI__OP_DB3              192.168.189.7
+            
+AMI_OP_OPSWAT1       192.168.189.8
+AMI_OP_OPSWAT2       192.168.189.9
+AMI_OP_OPSWAT3       192.168.189.10
+AMI_OP_OPSWAT4       192.168.189.11
+            
+AMI_GW_ORG1            192.168.189.12
+AMI_GW_ORG2            192.168.189.13
+AMI_GW_ORG3            192.168.189.14
+AMI_GW_ORG4            192.168.189.15
+            
+AMI_GW_YEL1             10.230.60.1
+AMI_GW_YEL2             10.230.60.2
+            
+AMI_GW_BLU1             147.237.71.13
+AMI_GW_BLU2             147.237.71.14
+
+
+בברכה,  
+
+ 
+ 
+ 
+                  
+     	מוריה תג'ר
+צוות יישומי אבטחת מידע
+moriat@digital.gov.il
+
+
+
+---
+Category: רשות המיסים - מכס ומע"מ
+Subject: שחרור כרטיס נעול
+Body: אתי אל-על זינגר
+מרכזת בלו ומס קניה
+היחידה הארצית לבלו ומס קניה
+טל':     074-7619786
+מייל : EtiEl@taxes.gov.il
+=============
+בניסיון לשחרר כרטיס מנעילה מתקבלת שגיאה 
+תהליך נכשל
+מדובר בכרטיס ישן עם פס מגנטי
+אליאן ת.ז 039789284.
+
+---
+Category: משרד התרבות והספורט
+Subject: תקלה בביטול שיוך כרטיס זמני
+Body: שלום רב,
+
+אני לא מצליחה לבטל שיוך של כרטיס זמני ישן
+
+על עובד ספציפי במערכת ההנפקה עקב קבלת הודעת השגיאה הבאה:
+
+חלה תקלה בייבוא הנתונים. 
+
+פרטי העובדת:
+
+שם: מאיה אשכנזי.
+מס' תעודת זהות: 021397138
+ 
+
+בברכה,
+
+שיר אמאנו
+מס' טלפון נייד: 050-5739832
+כתובת מייל: ShirAm@most.gov.il
+---
+Category: מערך הדיגיטל הלאומי
+Subject: אישור לאלרו
+Body: Pending password access request
+Dear, Sir or Madam 
+A password access request is pending your approval. 
+Requester details
+Requester name: Vorobyov
+Requester user: Dmitry.Vorobyov.Audiocodes.alero
+Requester email: dmitry.vorobyov@audiocodes.com
+Requester phone: +972547499855
+Account details
+Account name: Root\Operating System-VMWareMGMT-Alero-DualControl-Alert - MGMT-vmdmitryv
+Safe: Audiocodes - Dmitry Vorobyov
+Device User Name: vm\dmitryv
+Device Address: Alert - MGMT
+Request details
+Issued on: 30/12/2025 14:31:54
+Request Id: 180
+Request start date: 30/12/2025 14:00:00
+Request end date: 30/12/2025 22:00:00
+Request type: Multi
+Reason: (ConnectionClient=PSM-MGMT) work today
+Ticketing System: N/A
+Ticket ID: N/A
+To review the request, click the following link
+Thanks 
+
+---
+Category: רשות המיסים - מכס ומע"מ
+Subject: ביטול כרטיס זמני
+Body: דודי אמר ר' תחום בכיר מוסמך מתודולוגיות סייבר
+טלפון: 074-7612374 | נייד: 054-4773020
+דוא"ל: Dudiam@taxes.gov.il
+ רשות המסים מכס ומע"מ
+==================
+תוכלו בבקשה לבטל שיוך כרטיס לעובדת אביטל ניסנוב 205590474
+
+---
+Category: משרד התרבות והספורט
+Subject: תקלה בביטול שיוך כרטיס זמני
+Body: שלום רב,
+
+אני לא מצליחה לבטל שיוך של כרטיס זמני ישן
+
+על עובד ספציפי במערכת ההנפקה עקב קבלת הודעת השגיאה הבאה:
+
+חלה תקלה בייבוא הנתונים. 
+
+פרטי העובד:
+
+שם: גבריאל אושרנקו.
+מס' תעודת זהות: 204189633
+ 
+
+בברכה,
+
+שיר אמאנו
+מס' טלפון נייד: 050-5739832
+כתובת מייל: ShirAm@most.gov.il
+
+---
+Category: הנהלת בתי המשפט
+Subject: תקלה בהנפקת כרטיס קבוע / הארכת תוקף כרטיס של עובדת במערכת ההנפקה
+Body: בוקר טוב, 
+מנסה להנפיק/הארכת תוקף  כרטיס של שרה בראור ת.ז 311613293 ומקבלת את השגיאה הבאה:
+ 
+
+
+
+
+
+ 
+
+---
+Category: משרד התחבורה והבטיחות בדרכים
+Subject: תקלה בשרת mot-mapi מנסה לפרסם art catalog ולא עובד
+Body: שם: מורן בן שבת.
+מס' טלפון נייד: 0524615269. 
+
