@@ -1,0 +1,1575 @@
+0: (אל תשנה) פנייה
+1: (אל תשנה) בדיקת סיכום של שורה
+2: (אל תשנה) השתנה ב:
+3: כותרת
+4: מספר פנייה
+5: לקוח
+6: פונה
+7: סוג
+8: מקור פניה
+9: אחראי
+10: מועד פתיחת הפנייה
+11: תיאור מפורט
+12: מהות פנייה
+13: מוצר
+14: 4686982b-47e6-f011-913f-005056b5d8cc
+15: 6szy3DUc+sMvygcwudODeEY9wkZetDuaxeosq9NL0Fys2U7MLTcTVhEQclg2mFmzopx8FZe7POMGzpWHcEqzGQ==
+16: קבלת רשימת מורשים לביצוע בבקרת גישה
+17: 302176
+18: נציבות שירות המדינה
+19: אלון טייב
+20: בקשת שירות
+21: טופס לפתיחת פניה
+22: אור גרליך
+23: 4-רגילה
+24: נסגר
+25: שלום רב,
+
+לצורך בקרת גישה למורשי מערכת מנכ"ל ו-RA.
+אשמח לקבל רשימת מורשי גישה.
+
+תודה מראש!
+26: קבלת מידע
+27: מנכ"ל
+28: מערכת יובל
+29: 370f127b-3ae6-f011-913f-005056b5d8cc
+30: b96QhqmsP6Q9EwQ25aOWZpskSfrkQth5TCA498I1h4abnlB5FapR/YT8vWgFWnZ1TVG5GtWLaKOOAEzXuMjuHA==
+31: גישה למערכת מנכ"ל לצורך תפקידי כמנהל שותפות
+32: 302167
+33: מערך הדיגיטל הלאומי
+34: רואי רוזנבלט
+35: פורטל
+36: אשמח להרשאות למערכת כפי שיש לתהילה כהן תמים לצורך תפקידי כמנהל שותפויות 
+
+הפרטים שלי :
+
+רואי רוזנבלט
+תז: 314970682
+roeir@digital.gov.il
+0545885747
+
+37: f05f4fae-23e6-f011-9145-005056b5a9d6
+38: 2K26potwP1kbUtXLhGSXbgeuqONIC16A8zP9NdOUNdH/QPnhj1qA8ldsxRgmunaqng76yBR1Ry9tPeEwDSKyDw==
+39: מחיקת משתמש טל
+40: 302150
+41: מוקד תמיכה
+42: טלפון
+43: ענבר קבלו
+44: 025430240	טל	קורגן בן אלי	
+
+0528315755
+
+___________
+לבקשת שרו קרהואסר 
+45: מחיקת משתמש
+46: הזדהות לאומית
+47: c9a7927a-1fe6-f011-9145-005056b5a9d6
+48: GhzeLoFzpnM2/t+pRRTwlIsrb++9+4iErY8l67CZcRQ6LrtbMjRqECkyaLUZIIkdC+J81sGfLQQWqaXud9RZMQ==
+49: RE: הנפקת כרטיס זמני
+50: 302146
+51: רשות המיסים - מכס ומע"מ
+52: מוקד התמיכה
+53: שלום רב,
+בהמשך לשיחה טלפונית עמכם מצרפת את התקלה
+כרטיס זמני מספר 902181584 משוייך לעובד רועי אליאן ת.ז 039789284 (שכח את הקוד הסודי)
+לכן ניסיתי להנפיק אותו מחדש ללא הצלחה
+מראה תקלה ולא ניתן לבטל שיוך או להנפיק מחדש
+
+54: כרטיס זמני
+55: RA
+56: דן כהן | Cohen
+57: c3a5bafc-15e6-f011-9145-005056b5a9d6
+58: TOlT39iQ2UFer+R1IiNmEG/d7dqcMw47DFZEoh+HOgkWOGOqwIXvQvI9fTIY9BSB7FQt1tgbZJQE0dOz+gsywQ==
+59: אישור לאלרו
+60: 302143
+61: מייל
+62: Pending password access request
+Dear, Sir or Madam 
+A password access request is pending your approval. 
+Requester details
+Requester name: Zamir
+Requester user: Amir.Zamir.Police.alero
+Requester email: amirz@police.gov.il
+Requester phone: +972549797735
+Account details
+Account name: Root\Operating System-VMWareMGMT-Alero-DualControl-Alero-MGMT-vmamirz
+Safe: Police - Amir Zamir
+Device User Name: vm\amirz
+Device Address: Alero-MGMT
+Request details
+Issued on: 31/12/2025 08:48:29
+Request Id: 496
+Request start date: 31/12/2025 08:30:00
+Request end date: 31/12/2025 13:30:00
+Request type: Single
+Reason: (ConnectionClient=PSM-MGMT) SQL
+Ticketing System: N/A
+Ticket ID: N/A
+To review the request, click the following link
+Thanks 
+
+63: הוספת/גריעת משתמשים
+64: אלרו
+65: f5a612dd-15e6-f011-9145-005056b5a9d6
+66: mLvL+55v9r6KZ+3ULdOKr2C0qBrshVJU5IIuKkKzKUH/nb//MZQ+koP2TUNp4wlDvyLu+mw/Qzl7UlOQ4Uc39A==
+67: 302142
+68: Pending password access request
+Dear, Sir or Madam 
+A password access request is pending your approval. 
+Requester details
+Requester name: Oz Cohen
+Requester user: Elad.Oz-Cohen.Matrix.alero
+Requester email: eladoc@matrix.co.il
+Requester phone: +972542121084
+Account details
+Account name: Root\Operating System-VMWareMGMT-Alero-DualControl-Alero - MGMT-vmeladoc
+Safe: Matrix - Elad Oz Cohen
+Device User Name: vm\eladoc
+Device Address: Alero - MGMT
+Request details
+Issued on: 31/12/2025 08:11:24
+Request Id: 74
+Request start date: 31/12/2025 08:00:00
+Request end date: 31/12/2025 19:00:00
+Request type: Multi
+Reason: (ConnectionClient=PSM-MGMT) working
+Ticketing System: N/A
+Ticket ID: N/A
+To review the request, click the following link
+Thanks 
+
+69: 24c3d374-8ee5-f011-9145-005056b5a9d6
+70: v3J7GdlFksTiezM8LHgmeAySEd+7U3tDsEex2okc/LP6PlQPvCzS1GuFS4p5gF2zF8cx7aoGa0EUoP6R7wgrtA==
+71: תקלה בהנפקת כרטיס לעובדת במערכת ההנפקה
+72: 302118
+73: הנהלת בתי המשפט
+74: לימור בן חמו
+75: תקלה בשירות
+76: שלום ,
+מנסה להנפיק כרטיס חדש לעובדת אביבה אבוקסיס ת.ז 016389447 ללא הצלחה
+ 
+
+
+
+
+ 
+
+77: 79c84f9f-8de5-f011-9145-005056b5a9d6
+78: 8zJbjSxVJV+GcbUZUC8zjzMswro/lSo02SLuy7a2CtUObKKx/oI7/dMYUS21u1QxiWuTqrWT2hh6kp7avx5gFQ==
+79: תקלה בהנפקת כרטיס זמני במערכת ההנפקה
+80: 302117
+81: בית חולים וולפסון - המרכז הרפואי ע"ש א. וולפסון
+82: שלום רב
+
+זו שגיאה שאני מקבל בניסיון להנפיק כרטיס זמני מסויים. מצו"ב קובץ לוג 8133. 
+
+מתקבלת הודעת השגיאה הבאה:
+
+כרטיס אינו מוגדר כזמני.
+
+פרטי העובדת עליה רוצים להנפיק כרטיס זמני:
+
+שם: אלאא דראושה.
+מס' תעודת זהות: 319152955
+
+ 
+
+ בברכה,
+אביעזר מור יוסף
+מנהל ענף מערכות מידע
+מערכות מידע ותקשוב
+טלפון     | 03-5028373 
+מס' טלפון נייד: 0547702344
+
+
+ 
+
+
+83: 549f8782-8ce5-f011-9145-005056b5a9d6
+84: qA3LgRh/D61QPYisu9y8cp7obNvNXTpc1r96FQMDm+q0gCdhcrMez2Q4+ybziVpal+v/YXyCllbmX4CLX3BRSg==
+85: 302115
+86: שלום רב
+
+זו שגיאה שאני מקבל בניסיון להנפיק כרטיס זמני מסויים. מצו"ב קובץ לוג 9710
+
+מתקבלת הודעת השגיאה הבאה:
+
+חלה תקלה בייבוא הנתונים.
+
+פרטי העובדת עליה רוצים להנפיק כרטיס זמני:
+
+שם: אנג'לה אלמלך
+מס' תעודת זהות: 314199977
+
+ 
+
+ בברכה,
+אביעזר מור יוסף
+מנהל ענף מערכות מידע
+מערכות מידע ותקשוב
+טלפון     | 03-5028373 
+מס' טלפון נייד: 0547702344
+ 
+
+
+ 
+
+
+87: 0bbc4c91-89e5-f011-9145-005056b5a9d6
+88: PnSD7r2l9KFAXWZbccQK5OY9CXoKUr6xNtVMYXHDINN3AdtSvAjuWVC0Zv73LZjfdbl796k7ICZiaoWQKiMz4Q==
+89: 302114
+90: שלום רב
+
+זו שגיאה שאני מקבל בניסיון להנפיק כרטיס זמני מסויים. מצו"ב קובץ לוג 3007
+
+אני מקבל את הודעת השגיאה הבאה:
+
+אין לך הרשאה לביצוע פעולה זו.
+
+פרטי העובד שעליו רוצים להנפיק כרטיס זמני:
+
+שם העובדת: אנה ניקולוב
+מס' תעודת זהות: 323768143
+
+
+
+ 
+
+ בברכה,
+אביעזר מור יוסף
+מנהל ענף מערכות מידע
+מערכות מידע ותקשוב
+טלפון     | 03-5028373 
+מס' טלפון נייד: 0547702344
+ 
+
+
+ 
+
+91: 231defd8-85e5-f011-9145-005056b5a9d6
+92: 9wmQymKUHaMAAzo35E3oul7qzV+917sdCjFz5OsXLIUHWwpKLZK21ILrqwPERKO3q1QYaoU8FIzmQXoK3XEuFg==
+93: 302104
+94: Pending password access request
+Dear, Sir or Madam 
+A password access request is pending your approval. 
+Requester details
+Requester name: Gammer
+Requester user: Eitan.Gammer.Ness-tech.alero
+Requester email: eitan.gammer@ness-tech.co.il
+Requester phone: +972544861617
+Account details
+Account name: Root\Operating System-VMWareMGMT-Alero-DualControl-Alero-MGMT-vmeitang
+Safe: Ness-tech - Eitan Gammer
+Device User Name: vm\eitang
+Device Address: Alero-MGMT
+Request details
+Issued on: 30/12/2025 15:34:14
+Request Id: 277
+Request start date: 30/12/2025 15:30:00
+Request end date: 30/12/2025 23:30:00
+Request type: Multi
+Reason: (ConnectionClient=PSM-MGMT) כניסה לשרתים
+Ticketing System: N/A
+Ticket ID: N/A
+To review the request, click the following link
+Thanks 
+
+95: 7f2d88f6-84e5-f011-9145-005056b5a9d6
+96: 3VHoHbwBD6r+6KSAbeaLr5vK0stfLHZwT4y92deVTuh9WkDgKVqym9ndDSyuZprsg/ImkHAUTPmTQyVQi/VJgQ==
+97: 302102
+98: Pending password access request
+Dear, Sir or Madam 
+A password access request is pending your approval. 
+Requester details
+Requester name: Haimovich
+Requester user: Shimrit.Haimovich.BOI.alero
+Requester email: shimrith@matrix.co.il
+Requester phone: +972505722901
+Account details
+Account name: Root\Operating System-VMWareMGMT-Alero-DualControl-Alero - MGMT-vmshimrith
+Safe: BOI - Shimrit Haimovich
+Device User Name: vm\shimrith
+Device Address: Alero - MGMT
+Request details
+Issued on: 30/12/2025 15:32:08
+Request Id: 1
+Request start date: 30/12/2025 15:30:00
+Request end date: 30/12/2025 18:00:00
+Request type: Multi
+Reason: (ConnectionClient=PSM-MGMT) test
+Ticketing System: N/A
+Ticket ID: N/A
+To review the request, click the following link
+Thanks 
+
+99: 087a2d98-83e5-f011-9145-005056b5a9d6
+100: 2QZWhEbvTCQVsrwjNiSPNHtKMe5ZdT6BVFlnNVvmyrHpTBkrrUxkZ0iCnfUd/2Z4ZkMTnZdvHLIaahnSaUmSpw==
+101: 302100
+102: Pending password access request
+Dear, Sir or Madam 
+A password access request is pending your approval. 
+Requester details
+Requester name: Kariti
+Requester user: Moshe.Kariti.Ideo-digital.alero
+Requester email: Moshe.Kariti@ideo-digital.com
+Requester phone: +972542086404
+Account details
+Account name: Root\Operating System-VMWareMGMT-Alero-DualControl-Alero - MGMT-vmmoshek
+Safe: Ideo-digital - Moshe Kariti
+Device User Name: vm\moshek
+Device Address: Alero - MGMT
+Request details
+Issued on: 30/12/2025 15:05:41
+Request Id: 105
+Request start date: 30/12/2025 15:00:00
+Request end date: 30/12/2025 15:30:00
+Request type: Single
+Reason: (ConnectionClient=PSM-MGMT) work
+Ticketing System: N/A
+Ticket ID: N/A
+To review the request, click the following link
+Thanks 
+
+103: 8526035f-80e5-f011-9145-005056b5a9d6
+104: JTtovmYrwu92UDPgVa4sG8QyUrU8U02PPbvlXdIt4ybVjWPOTUrRW07J9bh5imlSpV+KRe/vXZpamJOCvhElOQ==
+105: הרשאות גישה וניהול לשרתים באלרו
+106: 302099
+107: מוריה תג'ר
+108: הי, 
+
+הוספנו גישה באלרו לאינטגרטור של בולוורקס Igor Bezverhi
+תצרו לו בבקשה משתמש בVCENTER ותנו לו הרשאות על מכונות האלה:
+
+Goa-mng                          192.168.189.29
+Goa-logs                           192.168.189.46
+AMI_MFT_OP_CORE1   192.168.189.8
+AMI_MFT_OP_CORE2   192.168.189.2
+AMI_MFT_OP_CORE3   192.168.189.3
+AMI_MFT_OP_CORE4   192.168.189.4
+            
+AMI__OP_DB1              192.168.189.5
+AMI__OP_DB2              192.168.189.6
+AMI__OP_DB3              192.168.189.7
+            
+AMI_OP_OPSWAT1       192.168.189.8
+AMI_OP_OPSWAT2       192.168.189.9
+AMI_OP_OPSWAT3       192.168.189.10
+AMI_OP_OPSWAT4       192.168.189.11
+            
+AMI_GW_ORG1            192.168.189.12
+AMI_GW_ORG2            192.168.189.13
+AMI_GW_ORG3            192.168.189.14
+AMI_GW_ORG4            192.168.189.15
+            
+AMI_GW_YEL1             10.230.60.1
+AMI_GW_YEL2             10.230.60.2
+            
+AMI_GW_BLU1             147.237.71.13
+AMI_GW_BLU2             147.237.71.14
+
+
+בברכה,  
+
+ 
+ 
+ 
+                  
+     	מוריה תג'ר
+צוות יישומי אבטחת מידע
+moriat@digital.gov.il
+
+
+
+109: d437c360-7ee5-f011-913f-005056b5d8cc
+110: UgDn+LVfFQpfkWIKzfy9ZumAVeR7JeWTgsGEH57ZfREOSCnoIIQ0hC1CgEOwPcA22VN06tvp84pufyiLqUpZyA==
+111: שחרור כרטיס נעול
+112: 302095
+113: ילנה רייטמן
+114: אתי אל-על זינגר
+מרכזת בלו ומס קניה
+היחידה הארצית לבלו ומס קניה
+טל':     074-7619786
+מייל : EtiEl@taxes.gov.il
+=============
+בניסיון לשחרר כרטיס מנעילה מתקבלת שגיאה 
+תהליך נכשל
+מדובר בכרטיס ישן עם פס מגנטי
+אליאן ת.ז 039789284.
+
+115: cb094711-7ee5-f011-9145-005056b5a9d6
+116: rjInKbb/cnFJI9sStICp3gp2HoBLYJ6Mc4Tx05n+7RQgWDlhgN6p/I3Cf29s0Jitcy91hOlrP6pnKzJ1iFi46w==
+117: תקלה בביטול שיוך כרטיס זמני
+118: 302094
+119: משרד התרבות והספורט
+120: שיר אמאנו
+121: שלום רב,
+
+אני לא מצליחה לבטל שיוך של כרטיס זמני ישן
+
+על עובד ספציפי במערכת ההנפקה עקב קבלת הודעת השגיאה הבאה:
+
+חלה תקלה בייבוא הנתונים. 
+
+פרטי העובדת:
+
+שם: מאיה אשכנזי.
+מס' תעודת זהות: 021397138
+ 
+
+בברכה,
+
+שיר אמאנו
+מס' טלפון נייד: 050-5739832
+כתובת מייל: ShirAm@most.gov.il
+122: ab923122-7de5-f011-9145-005056b5a9d6
+123: 9ctd53UamJC0J9RamkWpRZFSmAXlGEfOcI2LjSWoOmL1CeZFhMsy4fzOhD+BQ/jfcN+BnCyK0N1/Ve1j8q9/9Q==
+124: 302093
+125: Pending password access request
+Dear, Sir or Madam 
+A password access request is pending your approval. 
+Requester details
+Requester name: Vorobyov
+Requester user: Dmitry.Vorobyov.Audiocodes.alero
+Requester email: dmitry.vorobyov@audiocodes.com
+Requester phone: +972547499855
+Account details
+Account name: Root\Operating System-VMWareMGMT-Alero-DualControl-Alert - MGMT-vmdmitryv
+Safe: Audiocodes - Dmitry Vorobyov
+Device User Name: vm\dmitryv
+Device Address: Alert - MGMT
+Request details
+Issued on: 30/12/2025 14:31:54
+Request Id: 180
+Request start date: 30/12/2025 14:00:00
+Request end date: 30/12/2025 22:00:00
+Request type: Multi
+Reason: (ConnectionClient=PSM-MGMT) work today
+Ticketing System: N/A
+Ticket ID: N/A
+To review the request, click the following link
+Thanks 
+
+126: c5d8bda7-7ce5-f011-913f-005056b5d8cc
+127: mS29cC3vUrt47ToQWAaED1+hvROAqPjMGKF9PVOEaRpDOTzEV7QxORXBbdt3fuNg/VbH/xC1V0HD+eRbsR7RVA==
+128: ביטול כרטיס זמני
+129: 302092
+130: דודי אמר ר' תחום בכיר מוסמך מתודולוגיות סייבר
+טלפון: 074-7612374 | נייד: 054-4773020
+דוא"ל: Dudiam@taxes.gov.il
+ רשות המסים מכס ומע"מ
+==================
+תוכלו בבקשה לבטל שיוך כרטיס לעובדת אביטל ניסנוב 205590474
+
+131: 47075e9c-7be5-f011-9145-005056b5a9d6
+132: 7QVwchaa2KABiGIoiqhGmts4Pd4Fw17ykE1Mgs+hUdgiZjjA/IKqHYihSazUz2o/g/ISb2uxnwl+D/PFc/3SsA==
+133: 302090
+134: שלום רב,
+
+אני לא מצליחה לבטל שיוך של כרטיס זמני ישן
+
+על עובד ספציפי במערכת ההנפקה עקב קבלת הודעת השגיאה הבאה:
+
+חלה תקלה בייבוא הנתונים. 
+
+פרטי העובד:
+
+שם: גבריאל אושרנקו.
+מס' תעודת זהות: 204189633
+ 
+
+בברכה,
+
+שיר אמאנו
+מס' טלפון נייד: 050-5739832
+כתובת מייל: ShirAm@most.gov.il
+
+135: 5ad5a23e-7ae5-f011-9145-005056b5a9d6
+136: ZmpR6MArSgJE7Zv3X44d5GIeEuX/lNyXCeLTZuwrdYtLj625rJ7X9/XYsOJZ3wW7gTJrUVySrWJ3ESI8HOOpmg==
+137: תקלה בהנפקת כרטיס קבוע / הארכת תוקף כרטיס של עובדת במערכת ההנפקה
+138: 302087
+139: בוקר טוב, 
+מנסה להנפיק/הארכת תוקף  כרטיס של שרה בראור ת.ז 311613293 ומקבלת את השגיאה הבאה:
+ 
+
+
+
+
+
+ 
+
+140: 68994548-75e5-f011-9145-005056b5a9d6
+141: +tPlMcYKah7wGJg5Da3mNksj9w2jxFOSUOg60AH2DkcdSL+S900crqzJM0JuO1H+clKBGXNjAtpV+JhXJ0Iuqw==
+142: תקלה בשרת mot-mapi מנסה לפרסם art catalog ולא עובד
+143: 302082
+144: משרד התחבורה והבטיחות בדרכים
+145: שם: מורן בן שבת.
+מס' טלפון נייד: 0524615269. 
+146: 4d031db6-74e5-f011-913f-005056b5d8cc
+147: 1b7wkk/1YalHQlka4s6Og5VIt/TTcT7T0vbhJMlVuShuSIhKNGdqL6yBe6yyT05q1+JlyNc6nsDVChiN2i31bA==
+148: מתן הרשאות קידוד 
+149: 302080
+150: משרד המשפטים
+151: משי מורד
+152: אודה למתן הרשאות קידוד לעובדת -
+לינוי טרכטנברג
+ת.ז -203019690
+153: הוספת/גריעת הרשאות
+154: 8c14d375-6fe5-f011-9145-005056b5a9d6
+155: kcKCrad/xxiiOabIMAiSR/NC3Ipbb67SjeK/wi4mmTy6/BSWFuaFIlcp5v36GFcw2a7oegnwd4R1GHA1jbO77Q==
+156: עזרה לספק במערכת יהלום
+157: 302075
+158: שם: רון גבע. 
+מס' טלפון נייד: 0547550602. 
+159: מידע והדרכה
+160: יהלו"ם
+161: 350187ff-6be5-f011-913f-005056b5d8cc
+162: Tq1aj8mUYRij8sLEu/Pr1EbC4TYuL/4dYWx4Q0IbJdNzMecyQxsPKZHaTWMD0elQWegQObihUNofu9svcIvAaw==
+163: הרשאות
+164: 302071
+165: מערך הסייבר הלאומי
+166: שלום רב 
+אבקש לתת גישה לדומיין  PITA לפורטל יה"ב
+עבור המשתמש ת.ז. 308841386
+שם: ולדימיר גוריאצ'י
+מייל: vladimirg@archives.gov.il
+
+
+167: מנ"ה
+168: e13cd897-68e5-f011-913f-005056b5d8cc
+169: UkIudgMtCdnhjcWuFWt6aDbzUxkQ/SUrIVP+8nGFa7aug6a6NIcUm3F34HZoEzxRKBaF8+cHOrbxmCMaxmjRbw==
+170: הקמת קבוצה במנ"ה
+171: 302066
+172: מיכאל אליזרוב
+173: יהונתן דהאן
+174: היי
+
+אשמח אם תוכלו להוסיף את המשתמשים הבאים לקבוצה panter_energy
+
+גיל בורוכוף - 314778796
+רועי פרשר – 300139557
+אבי דוד – 061270658
+עופר שמביק  - 040119216
+עידן אליאס – 316482041
+אלידור אלקיים – 302727706
+
+תודה
+
+ 
+ 
+                                        
+     	מיכאל אליזרוב
+טכנולוג אבטחת מידע והגנה בסייבר
+ 
+MichaelE@digital.gov.il
+נייד: 050-5905990 | משרד: 02-6484641 
+מזכירות: 02-6664666 | עם ועולמו 3, גבעת שאול, ירושלים
+
+
+
+175: c0bb6c60-68e5-f011-913f-005056b5d8cc
+176: fiPLawiepXVYGcQZ87xpdAfMQvKlz35HXMUbqryuwTuF3VXJ62oz4NWejqKvjTm30Cb6KuMd4/gTXUo+A+cgZA==
+177: ביטול שיוך
+178: 302065
+179: כבאות והצלה לישראל
+180: ת.ז. 31818833 משוייך למשרד השיכון
+
+יש לשחרר את העובד
+181: dbd9b680-67e5-f011-9145-005056b5a9d6
+182: mEQgFEnYqw8VOsTlrFOuHCa7d0G6xiEKZBoPzOu9x+6BsdBx7t3/8Pmkh915eEkHl6WF0TGPw60nNxfeUD5suw==
+183: 302063
+184: שם: אלמה מלי.
+רשות הפטנטים
+מס' טלפון נייד: 0506217510. 
+185: 5d99241f-67e5-f011-9145-005056b5a9d6
+186: J6J5TKtfHqgV3bakn/rQd97KlqyK/znWTrd5kLFUgjrF5QvWd02bFyW9CGOfUIL9RBh1u6IIS3zJp0uNnqZnww==
+187: עזרה בכניסה לפרויקט TFS
+188: 302061
+189: שחם סלונים
+190: בוקר טוב
+אני לא יכול להכניסה ל https://tfs.vcloud.gov.il.
+המשתמש של vcloud\shachams
+תודה 
+שחם
+
+ 
+ 
+                                        
+     	שחם סלונים
+QA automation| יחידת הדאטה והבינה המלאכותית
+ 
+shachams@digital.gov.il
+נייד 0506933444
+בית פז, שדרות המקצועות 11, מודיעין
+
+
+
+
+191: איפוס סיסמה
+192: TFS
+193: 5aa69b0b-67e5-f011-913f-005056b5d8cc
+194: UA/aqGq8LnmF8yeNgFZMN7DjRa/Ip9FBg73zXwz182AdwCugPICZe4MtKhXIy6hhyPuY3A5TWeHi33k7GQNBbw==
+195: 302059
+196: עלמנש אסתר בזאביך סטודנטית 
+נייד: 054-3481596
+דוא"ל: Alemneshbe@csc.gov.il
+=============
+שלום רב,
+אשמח לביטול כרטיס הזמני. יהודית קבדה – 309580744
+
+197: 2ba05d8d-66e5-f011-913f-005056b5d8cc
+198: F9W5ELdzB8UEO5PY2ulwA9mpCkN6EGPWl/uOq+E6qbDNlF78FnPLwuHn+NMIk2sMU3/6woBVEyrlvMOnXckxbg==
+199: 302057
+200: טל דבורין
+201: בשמחה נוי יקרה!
+@Support Gov אנא תנו הרשאות לפורטל העובדים של המערך בסביבת ID לתמיר.
+
+
+202: מיני סייט
+203: 4f6187bf-65e5-f011-9145-005056b5a9d6
+204: qlmfTHGtwZWouyg0WF+kkXwaTY+qOOvylEc4pEZ+Wg9CybDSuJI6eLIDbnKUD1cxV5Lz38C/Jg8mOEuUWJ2uvw==
+205: 302056
+206: Pending password access request
+Dear, Sir or Madam 
+A password access request is pending your approval. 
+Requester details
+Requester name: Ben Tora
+Requester user: Morran.Ben-Tora.MOT.alero
+Requester email: bentoram@mot.gov.il
+Requester phone: +972524615269
+Account details
+Account name: Root\Operating System-VMWareMGMT-Alero-DualControl-Alero - MGMT-vmmoranben
+Safe: MOT - Morran Ben Tora
+Device User Name: vm\moranben
+Device Address: Alero - MGMT
+Request details
+Issued on: 30/12/2025 11:48:20
+Request Id: 128
+Request start date: 30/12/2025 11:30:00
+Request end date: 30/12/2025 16:00:00
+Request type: Multi
+Reason: (ConnectionClient=PSM-MGMT) files
+Ticketing System: N/A
+Ticket ID: N/A
+To review the request, click the following link
+Thanks 
+
+207: e8e28553-65e5-f011-913f-005056b5d8cc
+208: 3/37aq7NfExd1sTtpIGx6aLdUIGxhrsWXekYO403wQWRjARt7dfLXlMoSU64ZtYYgKjMwb0fRCTKFC2kOwK/oQ==
+209: עדכון פרטים
+210: 302054
+211: משרד החינוך
+212: היי טליה,
+
+מבקשים לשנות את כתובת הדוא"ל של העובדת הר"מ מאחר ועברה למשרד החינוך ממשרד ממשלתי אחר
+
+שם מלא: רחל אדלר
+ת.ז: 300751161
+טלפון נייד: 052-7154303
+מייל: rachelad@education.gov.il
+
+אודה לעזרתך
+
+213: IDP משרדים
+214: 1fffbd21-65e5-f011-9145-005056b5a9d6
+215: bfmkVIJNvLBPHHUU7KYZ81oGAyVTc0LwJjth3SmwQ47pc4e1epMVtwNwcpGJc5XB3w8FBpZJ32oOIETmrn38Og==
+216: תקלה בכניסה לאלרו לסביבת שרתים בייצור ובטסט
+217: 302053
+218: שם: מורן.
+מס' טלפון נייד: 0524615269
+
+שם משתמש בPITA:
+
+moranben 
+
+שם שרת לבדיקה: mot-mapi
+219: 662c7c8d-64e5-f011-913f-005056b5d8cc
+220: TcIQD5LoN54WLFpu2qBEFgoQ5/vm0w/lNZ2CPuKTJVcwgpH3MHZaP80CUcn8zuo07/9cWLMsKAjVVsQeYzxL9w==
+221: הקמת משתמש
+222: 302052
+223: מיכל ניסימוב
+224: שלום רב,
+ 
+עתידים להצטרף למערך הדיגיטל הלאומי עובדים חדשים
+אודה לך על מתן הגדרות מתאימות, 
+
+להלן הפרטים:
+
+שם פרטי – עברית	רוני
+שם משפחה – עברית	ליאור
+שם פרטי - אנגלית	Roni
+שם משפחה - אנגלית	Lior
+ת.ז.	041709916
+מס' פלאפון	052-8651605
+היוזר הוקם בהצלחה
+Ronil
+Ronil@digital.gov.il 
+
+225: 22ea0b90-63e5-f011-9145-005056b5a9d6
+226: 2aMgdljfvJur4y22xucBEeGR+7Ls3ZuGHtqrwFf5FZFbs/BX4FSpK+98NQH9UEqXuMlAuaRscPyw+Hv2LB6/aw==
+227: תקלה בהנפקת כרטיס זמני לעובד/ת במערכת ההנפקה
+228: 302050
+229: משרד הפנים
+230: היי,
+
+משתמשת אצלנו מנסה להנפיק כרטיס זמני וברגע שמופיע הכפתור המשך על מנת לנתק מופיע התקלה הבאה:
+ 
+
+
+ 
+בברכה,
+ 
+דניאל סרגון
+מרכז תמיכה משרד הפנים
+אגף בכיר טכנולוגיות דיגיטליות ומידע
+   | danielser@moin.gov.il
+
+השינוי מתחיל מהפנים     www.moin.gov.il
+
+
+		
+
+231: cd9fea99-62e5-f011-9145-005056b5a9d6
+232: On6hcETLIhApAQKnOSOnCiKU6wTHKro0flW7tvS9l0LxTAZ1iYb8vYWxhfpr9OgDjMRYWRYREI6rnIOwoWh66A==
+233: 302048
+234: מנהל התכנון
+235: שלום 
+אני מנסה להנפיק כרטיס זמני לעובדת 
+רושם את ההודעה הבאה:
+
+חלה תקלה בייבוא הנתונים.
+
+מצורפים פרטי העובדת:
+
+שם: עינב יגל 
+מס' ת.ז. : 034750521
+
+
+  
+ 
+אליהו עמרמי 
+אמרכל המחוז 
+לשכת תכנון מחוז ירושלים 
+לשכת תכנון מחוז דרום 	
+0586641556 
+074-7697198 
+elyhauam@iplan.gov.il 
+
+		
+אתר מינהל התכנון - http://www.iplan.gov.il 
+
+
+236: 5e327d02-62e5-f011-913f-005056b5d8cc
+237: BQbfYQ4TNetLIBNCiAGgzm/jOMt46JCSLRFfp3NVakrf6CgIWWg/zJNkn61QKL+FizstoGXfowss+u1Eu9mnSA==
+238: App3240894-קוד אימות-שיר
+239: 302047
+240: מוקד אזרחים
+241: מערכת מוקד אזרחים
+242: איציק גלנצברג
+243: שם הפונה: שיר לנגר
+שם מלא של בעל החשבון: שיר לנגר
+מספר תעודת זהות:  204624951
+מספר טלפון ליצירת קשר: 033727519
+מספר טלפון עימו מתבצע ניסיון הרישום/התחברות: 4157475680 קידומת (+1)
+ספק הסלולר: t-mobile
+כתובת דואר אלקטרוני ליצירת קשר: shirzamir24@gmail.com
+כתובת דואר אלקטרוני עימה מתבצע ניסיון הרישום: 
+shirzamir24@gmail.com
+אופן קבלת קוד האימות: סמס 
+תפעולים: כיבוי והדלקה לטלפון 
+לוס אנגלס
+244: חסימת הודעות
+245: 4d1770ad-60e5-f011-9145-005056b5a9d6
+246: ExqSzxXfouyKx4GuhXa7QHPXoF0j8Q7s1pdQFcG4O/7mG5hBU7LxiXR6UijB40YHpFSNJmjJ9/vzpq1JlB/UGg==
+247: תקלה בשחרור כרטיסים נעולים במערכת ההנפקה
+248: 302045
+249: שלום רב,
+
+ישנה תקלה מהבוקר במערכת הנפקה, לא נותן לשחרר כרטיסים נעולים. מתקבל 'נכשל ויש לנסות שנית'.
+ניסינו מכמה יוזרים ובכמה כרטיסים שונים ומתקבלת אותה תוצאה.
+
+נשמח לעזרתכם,
+תודה רבה
+
+ 
+
+	מנחם ברון  מערכות מידע
+ 
+
+טלפון: 	     	נייד: +972504770522
+
+דוא"ל: Menachemba@csc.gov.il
+
+
+ 
+נציבות שירות המדינה
+אגף בכיר טכנולוגיות דיגיטליות ומידע	    
+
+
+
+
+250: d2b37fbf-56e5-f011-9145-005056b5a9d6
+251: uQpZUzBtuG+me2NaYnIa2F2UNmYuFZxx37zOsAiKWt0A8XqqYV4wHcFUjwbtSbmrc9JVvaEK3PjpGLaIV7onhw==
+252: ביטול כרטיס זמני על שם הדר תנעמי כנפו
+253: 302034
+254: הרשות לאכיפה במקרקעין
+255: ליטל אליעקב
+256: שלום אודה על עזרתכם עם בטול כרטיס זמני לעובדתהדר תנעמי כנפו ת"ז 206966371
+תודה רבה
+257: 9e005fa6-50e5-f011-9145-005056b5a9d6
+258: iOe6daU6bvDeYlJl0TubtMsMGhxGvFINMijndfLxluRvTdbX/AzOVzVn1U68iyry0kFv/ekOjpld8Z5jO+j9HA==
+259: 302026
+260: Pending password access request
+Dear, Sir or Madam 
+A password access request is pending your approval. 
+Requester details
+Requester name: Golan
+Requester user: Noa.Golan.Ness-tech.alero
+Requester email: noa.golan1@ness-tech.co.il
+Requester phone: +972525785605
+Account details
+Account name: Root\Operating System-VMWareMGMT-Alero-DualControl-Alero - MGMT-vmnoago
+Safe: Ness-tech - Noa Golan
+Device User Name: vm\noago
+Device Address: Alero - MGMT
+Request details
+Issued on: 30/12/2025 08:29:39
+Request Id: 114
+Request start date: 30/12/2025 08:30:00
+Request end date: 30/12/2025 21:00:00
+Request type: Multi
+Reason: (ConnectionClient=PSM-MGMT) עבודה מהבית
+Ticketing System: N/A
+Ticket ID: N/A
+To review the request, click the following link
+Thanks 
+
+261: 0d43648b-50e5-f011-9145-005056b5a9d6
+262: y9HfimRqixz+AsvlXxTH3fi9iWmCePHNFYUl2lusFcRplwn6T7iX9v8sK7EOm/z1tR4J9ULc2+eF3uG9Wl8SBw==
+263: 302025
+264: Pending password access request
+Dear, Sir or Madam 
+A password access request is pending your approval. 
+Requester details
+Requester name: Bitton
+Requester user: Yossi.Bitton.EDP.alero
+Requester email: yossi@edp.co.il
+Requester phone: +972526389992
+Account details
+Account name: Root\Operating System-VMWareMGMT-Alero-DualControl-MGMT-vmyossib
+Safe: EDP - Yossi Bitton
+Device User Name: vm\yossib
+Device Address: Alero -MGMT
+Request details
+Issued on: 30/12/2025 09:12:09
+Request Id: 325
+Request start date: 30/12/2025 08:30:00
+Request end date: 30/12/2025 18:00:00
+Request type: Multi
+Reason: (ConnectionClient=PSM-MGMT) שוטף
+Ticketing System: N/A
+Ticket ID: N/A
+To review the request, click the following link
+Thanks 
+
+265: 2782864e-50e5-f011-9145-005056b5a9d6
+266: RMTcVcViNeNVQhuDStHAmvt0K8X7N/bV18GOPZsvqMFJcINPOLEFMi0FsswPXxPhMuefVtAny2Dp7sEUa7PoSA==
+267: התחלת פיילוט משרד הבריאות - בקשה לחיווי כמה נכנסו למערכת GOVIDP
+268: 302023
+269: משרד הבריאות
+270: איציק כחילה
+271: טליה בוקר טוב,
+בשעה טובה התחלנו פיילוט אצלנו עבור 100 משתמשים רשומים אצלכם (כרגע 99 ליתר דיוק)
+אנחנו מריצים את הפיילוט בכמה פעימות אצלנו , בכל קבוצה בערך 20 משתמשים 
+
+היינו רוצים לקבל חיווי מי כבר נרשם ונכנס למערכת 
+פעם בכ  -3-5 חמישה ימים על פי הרשימה המלאה שאצלכם 
+אפשר גם רשימה רק של מי שכבר נכנס לשיקולכם 
+
+איך ניתן ליישם ? 
+אם ניתן לתת לנו הרשאה זמנית לצפות מה טוב – אם לא ניתן (כפי שכבר שציינת ) 
+באיזו תדירות תוכלו לשלוח לנו דוח? 
+אנחנו מעוניינים לעקוב מי טרם נכנס ובהתאמה – לשלוח תזכורות  
+
+תודה רבה 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+איציק כחילה  
+מנהל סיסטם ופרויקטים
+תשתיות אבטחת מידע וסייבר
+אגף טכנולוגיות דיגיטליות ודאטה
+חטיבת כלכלה, רגולציה וחדשנות
+טל: 02-5083125   |   פקס: 02-5655930
+נייד: 050-6265282
+ITZIK.KACHILA@MOH.GOV.IL
+
+
+ 
+ 
+ 
+ 
+ 
+
+
+
+ 
+
+
+
+
+272: גישה מרחוק
+273: fb646a40-50e5-f011-913f-005056b5d8cc
+274: /JkdP4xAitdiMtyYmk3Fcai/F4qsCppE0Z7xSYdmj+Rg6TtDttsyPG1/IiA9MVvIva5XmF/Wi+H0EGoNZUMEow==
+275: 302022
+276: משרד העלייה והקליטה
+277: יערית נוני
+278: אבקש לבטל כרטיס זמני על שם ענהאל במברגר הרשום על שמה.
+ת.ז. 305653214
+279: 4a74dd64-4fe5-f011-913f-005056b5d8cc
+280: HA6VIfULHKpkEOjjvALxnYBdqlPCQzL3lUt8O2jvPQhFKzREVISViTiLyXu+ThlCyOLTj52kIQIQTsyjcVqV4A==
+281: 302019
+282: ליאת קלינגר
+283: היי,
+
+העובדת יעל קוגמן ת"ז 209219765 איבדה את הכרטיס הזמני שהיה ברשותה.
+אודה לביטולו על מנת שאוכל להנפיק לה חדש.
+
+
+בברכה,
+ 
+ליאת קלינגר
+מרכזת ביטחון
+אגף חירום וביטחון
+054-8125882 | 073-332-0003 | LiatKl@moin.gov.il
+
+השינוי מתחיל מהפנים     www.moin.gov.il
+284: be4ed1fc-4ee5-f011-9145-005056b5a9d6
+285: W1DXU0XuX4SXdLprf7azOuz+FSSSLoXc8k8mM7eAWLA6BqEcTvk1IyiU8Gl3FGgjLqcHbuJaHqlyAv6K34+tpA==
+286: תקלה בכניסה למערכת הערכת ספקים - חוסר הרשאות
+287: 302018
+288: היי,
+לא יודעת מה קרה פתאום היום לא מצליחה להיכנס למערכת ספקים והדרכות.
+
+אודה לעזרה.
+
+ 
+
+
+
+
+
+ 	Tal Halevy	 
+ 	HRBP	 
+ 	T 03-9298654	 
+ 	M 052-3572828	 
+ 	 	 
+ 	
+ 	  
+
+				
+
+
+	
+
+289: הערכת ספקים
+290: 9fe5a6b3-4ce5-f011-913f-005056b5d8cc
+291: 4gL0Jn/0axzDhMHq43nfHGNy1xK24nJptzAN+GU7nHoELdLan7ZnCoyKwUOSECss7sO3L/6LRN6BvoYi7vpiRA==
+292: 302014
+293: סתיו משה
+294: היי,
+
+אני צריכה שתפתחו הרשאה למערכת סקרים למשתמשת-
+יפעת נג'ר דודו
+Jmyifatna
+yifatna@moin.gov.il
+029005451
+
+תודה!
+
+
+
+
+
+ 
+בברכה,
+ 
+סתיו משה
+מרכז תמיכה משרד הפנים
+אגף בכיר טכנולוגיות דיגיטליות ומידע
+   | stavmo@moin.gov.il
+
+השינוי מתחיל מהפנים     www.moin.gov.il
+
+
+		
+
+295: סקרים
+296: 536ad984-4ce5-f011-913f-005056b5d8cc
+297: ROi0+/nM36u9Y20nEijXRoRYIe2MW0Ot23AxwW2nFZdPVFNHWZQzMtZQlZAS+NYg9MgnZ+V0SesPW+ypU33edA==
+298: 302012
+299: Pending password access request
+Dear, Sir or Madam 
+A password access request is pending your approval. 
+Requester details
+Requester name: Tuvian
+Requester user: Hodaya.Tuvian.Iplan.alero
+Requester email: hodayatu@iplan.gov.il
+Requester phone: +972538272809
+Account details
+Account name: Root\Operating System-VMWareMGMT-Alero-DualControl-Alero - MGMT-vmhodayat
+Safe: Iplan - Hodaya Tuvian
+Device User Name: vm\hodayat
+Device Address: Alero - MGMT
+Request details
+Issued on: 30/12/2025 08:46:32
+Request Id: 245
+Request start date: 30/12/2025 08:30:00
+Request end date: 30/12/2025 17:30:00
+Request type: Multi
+Reason: (ConnectionClient=PSM-MGMT) .
+Ticketing System: N/A
+Ticket ID: N/A
+To review the request, click the following link
+Thanks 
+
+
+
+300: 0d02e2b5-4be5-f011-9145-005056b5a9d6
+301: ZumlTvZ7TDyrxM3+Up6gYWn5OnfK4N5wb0ZuLIkovE72JRH3vvuAiZ1EMPg51NQRcjMAx3xI00dGh4QSnvHDfw==
+302: תקלה בפרסום מכרז ממוכן מהיר במערכת יהלום עקב קבלת הודעת שגיאה
+303: 302008
+304: משרד החקלאות וביטחון המזון
+305: אורי בידרמן
+306: לצוות התמיכה שלום, 
+אני לא מצליח לפרסם מכרז במערכת יהלום עקב קבלת הודעת השגיאה הבאה:
+
+שגיאה בפרסום - חלה תקלה בפרסום, אנא פננה לתמיכה או נסה מאוחר יותר - תקלה בפרסום מכרז ממוכן מהיר מס' 2661 במערכת יהלום בדפדפן כרום
+מדובר במכרז מס' 2661 במערכת יהלום.
+
+אודה לעזרתכם, 
+איך לא – הכול דחוף... 
+תודה מראש,
+בידרמן אורי  
+משרד החקלאות וביטחון המזון – רכש 
+
+307: b8b77023-47e5-f011-913f-005056b5d8cc
+308: Ow+juU7CanlwENh7A728vMNKX5R3k8RqAOr4WD6QSa35zCiAIPHLsjZH8eIvR3rmSevT97KTGds0v4j98/0foA==
+309: הסרת הרשאות מנפיק
+310: 302003
+311: רשות מקרקעי ישראל
+312: רותם שלף
+313: בוקר טוב
+נודה לעזרתכם בהסרת הרשאות המנפיק לעובד הבא:
+שלומי נהרי
+ת.ז. 208144261
+
+תודה ויום נעים.
+314: 1ea09e4b-cce4-f011-9145-005056b5a9d6
+315: TDN7es3vEEOHZzW29+92qL31d4FHZ92qzDEp77ZPguzoDjJ6MD0jnbwzrSTchPaYEognk9LdJCGYKVQazG5lGg==
+316: 301990
+317: Pending password access request
+Dear, Sir or Madam 
+A password access request is pending your approval. 
+Requester details
+Requester name: Deri
+Requester user: Tsahi.Drei.Ideo-Digital.alero
+Requester email: tsahi@ideo-digital.com
+Requester phone: +972506611505
+Account details
+Account name: Root\Operating System-VMWareMGMT-Alero-DualControl-Alero - MGMT-vmtsahid
+Safe: Ideo-digital - Tsahi Deri
+Device User Name: vm\tsahid
+Device Address: Alero - MGMT
+Request details
+Issued on: 29/12/2025 17:27:16
+Request Id: 5
+Request start date: 29/12/2025 17:00:00
+Request end date: 29/12/2025 19:00:00
+Request type: Single
+Reason: (ConnectionClient=PSM-MGMT) Testing
+Ticketing System: N/A
+Ticket ID: N/A
+To review the request, click the following link
+Thanks 
+
+318: 122553e5-c9e4-f011-9145-005056b5a9d6
+319: QYcNQJ9vi3KZlvEap8NfYGrsIaBF0hqq2Zukuyc0OnzO/2L8YvTXyiSbOL9HHSpbQVHf+4TjiN0me07Vkej+DA==
+320: הרשאות למערכת סיוע בדיור
+321: 301988
+322: משרד הבינוי והשיכון
+323: ריצ'י ארול
+324: שלום,
+
+נא לתת הרשאה למערכת סיוע לדיור  https://diyur.moch.gov.il למשתמשים הבאים:
+
+•	שני אלון ת.ז. 200303444
+
+ריצ'י
+
+
+ 
+ 
+ 
+ריצ'י ארול
+מפתח תוכנה 
+אכלוס-נס	 
+טלפון  :
+נייד0545882173 :	 
+ . . . 
+ 
+
+						RichieE@moch.gov.il
+
+
+
+ 
+
+
+
+ 
+
+325: 922e5d72-c7e4-f011-9145-005056b5a9d6
+326: qp37UZdj1YvQSE0hro8EzwegYQ8XEj+GlwWpS+8uvh065R0L/a0vXl6Iql3GtqzNTYYzjAJ+Ju7dmjv9CMb2EA==
+327: תקלה בהתחברות לגישה מרחוק למשתמש ספציפי - לא מקבל קוד אימות לטלפון נייד
+328: 301986
+329: המשרד לביטחון לאומי
+330: אנג'ליקה גרנט
+331: שלום רב,
+
+יש בעיה אצל משתמש בשם עודד בר לב, אל מקבל סמס לטלפון נייד מעודכן תקין במערכת בהזדהות ממשלתית IDP
+תז 025003807
+טלפון 052-6039506
+
+ 
+	אנג'ליקה גרנט		 
+מוקד תמיכה טכנית עבור המשרד לביטחון לאומי | אגף טכנולוגיות דיגיטליות ומידע  		
+משרד: 073-365-8251 | Angelikag@mops.gov.il   
+	
+                                    
+	
+		 
+
+ 
+
+
+
+
+
+Email secured by Check Point 
+
+
+Email secured by Check Point 
+
+332: 839aa9d5-c5e4-f011-9145-005056b5a9d6
+333: RbXZy8V9Gp1i8bI2CCP27zAnJRYexE42RFRHV7kOypzW4xeKDolcQzqzWA9oc4CcGzy02tFFRtW3/KbAMXkCqQ==
+334: תקלה בכניסה לאלרו לספק חיצוני
+335: 301984
+336: שלום, 
+אנו ביום עליה ליצור וההרשאות נדרשות לי בדחיפות.
+תוכלו בבקשה לטפל?
+יש לי גישה לאלרו אף פג התוקף של הסיסמא של משתמש VM
+
+vm\roniam
+
+רוניה מלכיאלי
+מס' טלפון נייד: 0527119040
+337: fa4752e1-c4e4-f011-9145-005056b5a9d6
+338: yuvVqK7eQawonNjNn8O/xmJqlzpNF28XWtESthfNgnWghf260uFBHZAS6gi0hh4cTGzbymm0rc5S3fuADndTAw==
+339: תקלה בהנפקת כרטיס זמני במערכת ההנפקה על כרטיס שמקודד על אדם אחד אך במערכת ההנפקה מופיע אדם אחר
+340: 301982
+341:  היי
+
+לא מצליח להנפיק כרטיס זמני לעובד במערכת ההנפקה עקב כמה תקלות:
+
+העובד שרוצים להנפיק עליו כרטיס זמני פרטיו הם:
+
+שם: ספאא דחילאללה
+מס' תעודת זהות: 203045844
+
+מצב לוג+צילום מסך
+
+המשתמש שרשום על הכרטיס הוא ספאא דחילאללה תעודת זהות 203045844
+
+במערכת מזוהה אדם אחר השם דראושה אלאא ת.ז. 319152955
+
+
+ בברכה,
+אביעזר מור יוסף
+מנהל ענף מערכות מידע
+מערכות מידע ותקשוב
+טלפון     | 03-5028373 
+ 
+
+
+ 
+
+
+
+. 
+342: 0f605fb0-c4e4-f011-9145-005056b5a9d6
+343: OTItIuNwDFmvQ2Nk6Pto/p/6r8JHGUGWUBQEFLni07BSuMRBzw2GlHsykNgUVaYOFJgmPidKCLytFcX/h1355w==
+344: 301980
+345: Pending password access request
+Dear, Sir or Madam 
+A password access request is pending your approval. 
+Requester details
+Requester name: Maderer
+Requester user: Roni.Maderer.KMSLH.alero
+Requester email: Ronim@kmslh.com
+Requester phone: +972548101353
+Account details
+Account name: Root\Operating System-VMWareMGMT-Alero-DualControl-Alero-MGMT-vmronim
+Safe: KMS - Roni Maderer
+Device User Name: vm\ronim
+Device Address: Alero-MGMT
+Request details
+Issued on: 29/12/2025 16:34:19
+Request Id: 164
+Request start date: 29/12/2025 16:30:00
+Request end date: 29/12/2025 19:00:00
+Request type: Multi
+Reason: (ConnectionClient=PSM-MGMT) דוח פריטים
+Ticketing System: N/A
+Ticket ID: N/A
+To review the request, click the following link
+Thanks 
+
+346: d35c0091-c4e4-f011-9145-005056b5a9d6
+347: bWCk1tCucJqINBHrHJ+yyy0JFncDVV2AZPf7hO2jbEgHSNDOqG3aGgI+HfbA2Z5a1H95cVgTOanOPgRX+RqAhQ==
+348: 301979
+349: Pending password access request
+Dear, Sir or Madam 
+A password access request is pending your approval. 
+Requester details
+Requester name: Ben-Shoshan
+Requester user: Rut.Ben-Shoshan.Iplan.alero
+Requester email: RutB@iplan.gov.il
+Requester phone: +972527646547
+Account details
+Account name: Root\Operating System-VMWareMGMT-Alero-DualControl-Alero - MGMT-vmrutb
+Safe: Iplan - Rut Ben-Shoshan
+Device User Name: vm\rutb
+Device Address: Alero - MGMT
+Request details
+Issued on: 29/12/2025 16:28:21
+Request Id: 7
+Request start date: 29/12/2025 16:30:00
+Request end date: 29/12/2025 23:30:00
+Request type: Multi
+Reason: (ConnectionClient=PSM-MGMT) גרסת יצור
+Ticketing System: N/A
+Ticket ID: N/A
+To review the request, click the following link
+Thanks 
+
+350: 068c77a1-c3e4-f011-913f-005056b5d8cc
+351: WBwuVu3if2JAxXj2muabm54wXQluHAgr48iVgDwe3EPu2AT+dXDozWMLMC6pZHYoQ4S7pd9cEVPqllEuPnqTDQ==
+352: App3236689-מחיקת 3 משתמשים-גאני עבאס
+353: 301977
+354: מספר תעודת זהות:
+
+029209400
+
+שם מלא: עבאס ג'אני
+
+מספר טלפון ליצירת קשר:
+0525625665
+
+מספר טלפון עימו התבצע הרישום:
+0525625665
+
+כתובת דואר אלקטרוני ליצירת קשר:
+
+JANNAABBAS@GMAIL.COM
+
+כתובת דואר אלקטרוני עימה התבצע הרישום:
+
+JANNAABBAS@GMAIL.COM
+
+
+מועד הרישום למערכת:
+25/12/25
+
+
+לאיזה שירות מנסה לגשת: בדיקת סטטוס תלונה 
+
+שירות מאחורי מערכת ההזדהות הלאומית שנצרך לאחרונה: לא זוכרת
+
+
+לאחר מספר פניות למוקד כולל צוות הנדסה שביצע מחיקת משתמש עדיין לא מצליחה לפתוח משתמש מראה שגיאה שיש שימוש במספר טלפון ובמייל.
+355: 30df4c58-c3e4-f011-913f-005056b5d8cc
+356: axAhTN968UottbPaURtDkMQUY5fnLGZ3oUkvCt1zAGvGH7bgBINCI4KeqRDgFS6ALeg2P12Gh6Mg1zO/Zu9s8w==
+357: מתן הרשאת מנפיק
+358: 301976
+359: שלום
+מבקש לתת הרשאת מנפיק רגילה גם לעובדת הבאה:
+נועה תיירי 
+ת.ז.:   322992462  
+
+תודה.
+360: cc81f6aa-c1e4-f011-913f-005056b5d8cc
+361: 9bbc5IRBozYUrLtec3GYYAZ/kD7PLv+rUF9bAHj1g+I/0tujWzp/Ur1RPRLt+ewKgeFZCpLhoEhF7KYRnuE3xA==
+362: App3235647-האזור העסקי-אביה
+363: 301975
+364: שגיאה בהוספת מורשה 
+
+שם הפונה: אביה אילמן  
+מספר טלפון ליצירת קשר: 0522983325
+כתובת דואר אלקטרוני ליצירת קשר: k.hateva@gmail.com
+מספר זהות של המשתמש: 033801432
+שם מלא של המשתמש: אהרון אילמן 
+שגיאה מתקבלת: אופס משהוא השתבש 
+תיאור המקרה: בשלב האחרון של הוספת מורשה 
+תפעולים: ניקוי קוקיז אנונומי
+365: אזור עסקי
+366: אזור אישי
+367: cb32af9b-bfe4-f011-913f-005056b5d8cc
+368: 85CmMYBuJYtPjnVTx/3A/ya42yL12o4ptGeq3ed+CoBhVb1Pi18VwZFg30MIcPY3czen0oW7JjXpWVgJeV5NFA==
+369: App3239837-אישור שחרור תחנת מעבר-גיא
+370: 301973
+371: שם הפונה: גיא נועם
+מספר טלפון ליצירת קשר: 0505362380
+כתובת דואר אלקטרוני ליצירת קשר: guynoam10@gmail.com
+סוג הבקשה הנדרשת: אחודה
+מספר הבקשה: 208742
+שגיאה מתקבלת: לא ניתן לעדכן פרטי סוכן מכס
+תיאור המקרה: האזרח פותח פניה במסלול אך לא מצליך לשנות פירטי סוכן מכס
+תפעולים: כרום אנונימי איידג" 
+ח.פ יבואן: 515232791
+שם יבואן: גיא נועם
+ח.פ עמיל מכס: 510694920
+שם עמיל מכס: abטרנס לוגיסטיקה בע"מ
+מספר סוכן מכס: 08839
+372: בקשה לא מופיעה במסלול
+373: מסלול
+374: 4db75967-bfe4-f011-913f-005056b5d8cc
+375: GHYgzZ51fYDN4WS+Nqo9kv66vXkgt+YMTrQobmUUJ0wbc4uo6l+w49i1eh+e7JWLYc65rZViiWtfJxxfXS76gg==
+376: הרשאות לDRUPAL UPDATE
+377: 301972
+378: שירה מרקס ספונר
+379: שלום,
+מבקשת לצרף את:
+שם: אלה רז
+ת"ז: 201649530
+דוא"ל: EllaRa@sviva.gov.il
+
+
+תודה רבה,
+שירה.
+
+ 
+ 
+                   
+     	שירה ספונר
+רכזת נגישות מערך הדיגיטל
+מנהלת פרויקטים Gov.il
+ shiram@digital.gov.il
+נייד: 050-8288299, עם ועולמו 3, גבעת שאול, ירושלים
+
+
+380: 35faa0cc-bee4-f011-9145-005056b5a9d6
+381: mkCVE90tpSCG9Pqy8q52vWO2WxEE6Vy6N05nXqxw45GliiAg97fESSwmD77pjQxmJBq3sEc9ba/CGvMOmR8f9Q==
+382: שאלה על דגם כרטיס זמני
+383: 301971
+384: האם הכרטיס הזמני הזה הוא מהדגם הישן שלא ניתן לבטל שיוך?
+ 
+מס' כרטיס זמני: 901803566
+385: 6a5d98c3-bbe4-f011-913f-005056b5d8cc
+386: JFTpZmXjOOeg30QzvcRz2DanS59BCszrcYBkKximbKGw1oyizrS0wb9TyPXFBDkEPKVVl3sXOtYzSg6bhwkHUg==
+387: App3239597-מחיקת 3 משתמשים-שולמית
+388: 301965
+389: מספר תעודת זהות: 004655049
+שם מלא: שולמית להב
+מספר טלפון ליצירת קשר: 0506205518
+מספר טלפון עימו ניסה להירשם: 0506205518
+כתובת דואר אלקטרוני ליצירת קשר: shulalahav@gmail.com
+כתובת דואר אלקטרוני עימה ניסה להירשם: shulalahav@gmail.com
+ניתוב: מערכת הזדהות לאומית &gt; פרטי הקשר קיימים במערכת &gt; חיווי בהרשמה
+390: 4c1cae52-bbe4-f011-913f-005056b5d8cc
+391: ECWbECYZXsU5P3nBIvjNqLmEKKZuNhMDGOXHBLwbygYkwdL9mJkf8ERqdhVA1youhbf5YYDG9HDiAvrnISDfPg==
+392: App3238323-קוד אימות-בן
+393: 301963
+394: --------מערכת הזדהות---- לא מתקבל קוד אימות בהרשמה---
+
+באישור: מלכה מנהלת
+שם הפונה: בן ראובן גולן
+שם מלא של בעל החשבון: בן ראובן גולן
+מספר תעודת זהות: 028867737
+מספר טלפון ליצירת קשר: 0502886888
+מספר טלפון עימו מתבצע ניסיון הרישום/התחברות: 0502886888
+ספק הסלולר: פרטנר
+כתובת דואר אלקטרוני ליצירת קשר: bengolan@hotmail.com
+כתובת דואר אלקטרוני עימה מתבצע ניסיון הרישום: bengolan@hotmail.com
+אופן קבלת קוד האימות: סמס , עשה ניסיון בהקראה קולית גם לא התקבל
+תפעולים: 
+כיבוי הדלקה לא קיבל, 
+ניסיון ממחשב, 
+שליחת מסרון מהמנהלת גם לא מתקבל מסרון
+** בדק כבר עם ספק סולולרי טוענים שאין חסימת תוכן
+תיאור המקרה: האזרח פנה אלי לאחר שהיה כבר עם נציג שלנו כי הוא לא מקבל קוד אימות לטלפון בשלב האחרון של ההרשמה, אמרו לו לבדוק עם הספק סלולרי, כרגע חזר אלינו לאחר שבדק עם הספק סלולר, אנא בדיקתכם..
+395: 770b9ede-b9e4-f011-913f-005056b5d8cc
+396: J7WWCqaUdnNo4MUFgzrCfUKf9SXs4RQiZtZAn62COLXx7HxB9fbSF0Npe+zEHJR6bouPTWfCAlXy+rlSohA83g==
+397: 301959
+398: שלום 
+אודה לעזרתכם במתן הרשאת מנפיק רגילה לעובדת הבאה:
+טליה לוסטינג
+ת.ז. : 325251437
+
+תודה והמשך שבוע טוב
+399: cef8d647-b9e4-f011-9145-005056b5a9d6
+400: UaOJZk6/CROMhtqcvassaYBKgIhnzbDe+epV2PmPM7L0caQkHvklEqLSMaoaKxdFcmz6OyF+TtZwMFXjCckH3A==
+401: עזרה בהוספת חתימה דיגיטלית למסמך שכבר עם חתימה מתוכנת SIGN &amp; VERIFY דרך פורטל החתימות
+402: 301956
+403: משרד החדשנות, המדע והטכנולוגיה
+404: שלום רב,
+
+רשויות רבות מגישות למשרדנו קבצים שכבר חתומים דיגיטלית באמצעות תוכנת Sign &amp; Verify.
+
+בפורטל הנוכחי, בעת בחירת סוג הקובץ לחתימה, המערכת אינה מאפשרת לבחור או לזהות קבצים שכבר נושאים חתימה דיגיטלית קודמת מהסוג הנ"ל. 
+
+במערכת הישנה הייתה קיימת האפשרות להוסיף חתימה  על גבי קובץ חתום.
+
+הצורך לחתום חתימה נוספת על מסמכים מאושרים מהרשויות הוא חשוב להמשך התהליך .
+
+האם קיימת דרך בפורטל החדש להוסיף חתימה דיגיטלית על קובץ שכבר חתום?
+
+
+ 
+
+בברכה,
+
+Yehudit kaufmann
+Science and community
+Ministry of Innovation, Science &amp; Technology 	 
+יהודית קויפמאן
+ראש ענף מדע וקהילה
+אגף מדע וקהילה
+משרד החדשנות, המדע והטכנולוגיה
+Office02-5411852	עבודה : 02-5411852
+
+        
+			
+
+
+
+
+405: מוצר החתימות - פורטל החתימות
+406: 41c4159a-b8e4-f011-913f-005056b5d8cc
+407: MLFw+qjHw/0b/Fz9wJAedB72Pz/+BXLFqsrlykOEbC8RJYZOtPfj8ycc/LoRaO/B6KVdsXrcR/4TttxFZByjRg==
+408: הנפקת תעודה
+409: 301954
+410: הרשות הממשלתית למים ולביוב
+411: cbd43c8e-b8e4-f011-913f-005056b5d8cc
+412: JMbEDtZEZer3C7QJ4hFlRSmght3ysdfBY+NzkAG3utQoOOjUQk14kw3eQt1Xbf6tKJI/deOoLcGgO4PFLnwMtA==
+413: 301953
+414: משרד התקשורת
+415: e478e354-b8e4-f011-913f-005056b5d8cc
+416: qYEP6iaerVVGDnfIeW4D+blf32kBPraHtaQOy+aixJXSsUA8T8olLw17KnJ/mwElTYdUliXDaWXu0KwinaZTVA==
+417: 301952
+418: רשות האוכלוסין וההגירה
+419: 5cbeab47-b8e4-f011-913f-005056b5d8cc
+420: 5ohSXyaBtCuRDYAG7Mxeu3FNDvnhLrckOKkITvYdCsg4pyeMqpV1qd7P78O/fuGIiVYSWfLGeilbxoEMGywK/w==
+421: 301951
+422: 1fd9713a-b8e4-f011-913f-005056b5d8cc
+423: K+BXpvJVzcfQKcGmwxHi/bODgdjJA1vCctWAwFIdXHWPKGvgTJoxyRFYqNVucOGI6bUtYd6GrUJKbQJ+rEzjdQ==
+424: 301950
+425: 84afc12d-b8e4-f011-913f-005056b5d8cc
+426: gqj6og5IlTF7UZ+GNdLsWRIOvMJMCjqpeCRtcUn1Gdyf+hNCQ6iLHcTDiA1HQw9XwPLYify2lqrVPbb2nFP6HQ==
+427: 301949
+428: ad51e417-b8e4-f011-913f-005056b5d8cc
+429: d5ICvp2jDi34ZtAlNNqtmgIxdrbqnNBF1vCjVstuEZUrEJy8tGdVURD2v66nWsmuSKME35Eol0WWnpDFDq01Sw==
+430: 301948
+431: אסף כהן
+432: 88b1680a-b8e4-f011-913f-005056b5d8cc
+433: 3rgTTFtYvVBGVFvza/kQL8Gf7KfZWmfa/4iAVyHzyw+5PZ/6Qf6l67MqJgrWCrXfkb0wohUVOqdqWEtAbddijg==
+434: 301947
+435: 739a5304-b8e4-f011-913f-005056b5d8cc
+436: 8oFC8ARCGBlAWvIVGpRqSdC4N4+4geo7VcMgkpyAtdJlh9v2hNfg23dbsftumid3qorWKRuEzEJsJXocx3T/jg==
+437: 301946
+438: bc62caf5-b7e4-f011-913f-005056b5d8cc
+439: lHIVghMU4Xm5uAFHn9HrnHh7byDSz1PoMf/GX5O7HmpxcYswqWrv25pkGy9crDyCLmrS7WIFBAh3LteizQJ0gw==
+440: 301945
+441: 05b57ae9-b7e4-f011-913f-005056b5d8cc
+442: gNsLV7nmJr2wvTSoS0hG3eu0eLG0W5s2w0RgCpvpddpRCi/AWJJOSYugSqONQ4zwNnLAQc19DysUg3JGirhlJQ==
+443: 301944
+444: 9325c9e1-b7e4-f011-913f-005056b5d8cc
+445: QDAwmypKBhSrrBQKmOhR/wCwKeiGBi7Ct3VYzErxY1PYMuJUsdfNnd0G90hjnDDXYlNL3jmUN8GtBKm5XokCZg==
+446: 301943
+447: ecafd5cd-b7e4-f011-913f-005056b5d8cc
+448: DHLO+fzI5rQcu7Gzgu35IAUlS+pyZBdb0ubj7Upb1YVD0PIVV8D98+iN85Q1ZonnJQTby5XTZzcz3ertJ9/luQ==
+449: 301942
+450: 4a909dc0-b7e4-f011-913f-005056b5d8cc
+451: OjuMdDWwqSv0Fn0P7Pcy9MYhR4TVY//S0T4O4YZXlnoP9viviAh9moJlM8n62FZWZWf/iGuPwR0cYBEF171d2Q==
+452: 301941
+453: 58e69cb3-b7e4-f011-913f-005056b5d8cc
+454: IY25s/Uwq8mh9TMOb+HflPAm3cSaKxXPzGwF1Zvu4XDPHw5xd0bWgTHXOT5s4sjM6S1VMvl/f+g3ymF43wlT8A==
+455: 301940
+456: 631880a6-b7e4-f011-913f-005056b5d8cc
+457: CyFEBeRGHnp9Y7qW3CHLDp1Csay9gFMFGpGvR8/zz3UcWXv4/g9MZRgwFCfrrzbdKqZjrY9jrcYtmMJefPqO2g==
+458: 301939
+459: 8377d19f-b7e4-f011-913f-005056b5d8cc
+460: X2skzPv1itLLyF/D5e0jMIL3qaLkaEyZfQ7j0Gzx7E5y6J2bG6ujCQlMmHfjCNwAAKBTe/810p42/uthIAcnAQ==
+461: 301938
+462: c320b091-b7e4-f011-913f-005056b5d8cc
+463: lIIIeq7lJroKxb3If39CNNx4PDPx8yz/DGng6npG/d59/FDkrxSXMof5dCqQ4KZmhVvlOa17rm/WLdIN4Jc9uQ==
+464: 301937
+465: 6a46f78a-b7e4-f011-913f-005056b5d8cc
+466: O0yjm3zIjoxPCpuOkQ99krKfx6I0jghRDE2K8V3jDG5qLlv5WqlDXIBvO4FykaDIPsiPx88ITKlfFjF4V0aHzA==
+467: 301936
+468: 27c31184-b7e4-f011-913f-005056b5d8cc
+469: bvzRScHKTBEUeRlnwvSQpNDnK0Wfowe46vygD6DIZ7xSZ4Lr48g+9S9qTz4QCiZjBx41YguIpaigSaJ718qA1A==
+470: 301935
+471: 281af675-b7e4-f011-913f-005056b5d8cc
+472: Uo+MvM+oEL5Q7V7Cy7QV32bHXTddhX2c5qlHRyUZrpClG+jp+vhpQPEPdAtooTbAQXhJgMGQjn7j+C6LVRcorQ==
+473: 301934
+474: 06016468-b7e4-f011-913f-005056b5d8cc
+475: 12CZXfhuJmJTEgOCclZ395/Ru2hcVCelPU1iuCxu9HTH0ZGwDqAc5jM55usy4zTBNMrJI60xZC7A0XVDSt851g==
+476: 301933
+477: a6ad6e5b-b7e4-f011-913f-005056b5d8cc
+478: sZ/gX/vALxO0YYt+x0TjZpOKduj+3ds05MLyJviva0/6vJ+odhJCoSVKXkDghTeMO+hqGAStfRVo9zW8G6fx6Q==
+479: 301932
+480: e745854e-b7e4-f011-913f-005056b5d8cc
+481: OmMrSsomw8t5mO9YwCpHIAyOw09zvAeNPLE3h3h5RjwRY1e7iFPHBETfwxKq+sBXbzVadyWfENsVm/Xo115rQQ==
+482: 301931
+483: a47f054f-b6e4-f011-913f-005056b5d8cc
+484: NY5ytXplGG6ddWOhpZD71GD05XAOXTRiv62S4ZbdjUOs7Nr/w97t2H9MB3scutswlBxMSLECp1IgabLVPN9SRg==
+485: 301929
+486: שלום רב,
+אבקש לקבל הרשאה למערכת הסקרים של אגף הון אנושי – משרד החדשנות, המדע, הטכנולוגיה, התרבות והספורט, הכוללת הרשאות ליצירה, צפייה ועריכה.
+ת.ז. 206464539
+מייל  NoaBl@most.gov.il 
+487: 594c3922-b4e4-f011-913f-005056b5d8cc
+488: kMNWJercSaPR76eLyjWT8JmpjQD6i7YqoD1w+Jh6syK+Eo6NhonJG5pjNnxbeezOMOYRrE1okonFNywyX0GtRQ==
+489: 301923
+490: משרד האוצר
+491: צהריים טובים,
+
+אנא תנו לקטמה מנדפרו ת.ז : 327327482
+
+הרשאה לקבוצת מורשים למערכת אנפה
+
+https://anafa.mof.gov.il
+
+תודה ויום טוב,
+
+492: b4a16c8c-b3e4-f011-913f-005056b5d8cc
+493: hgFxaa5ezHlA6l2c8jGgc0gueUk+0/uUzr7UGArzxzvwBUtEFVkkJVEwYwOPxojCJAFK5MHb3SPO9vAfvmg0Jg==
+494: 301922
+495: משרד החוץ
+496: רבקה שטרסר
+497: צהרים טובים
+
+אבקש לתת הרשאת מנהל לטליה גסר 330729716
+
+יש לה הרשאה של נאמן ראשי מערכת מנכ"ל
+
+מצרפת טופס חתום ע"י הקב"ט
+
+498: 2cb1b535-b3e4-f011-913f-005056b5d8cc
+499: 7h62gRitvj1Ob8gACVQGZqTHrpIn2HE3Tx8eCZMlTiJKJwxLtrJpZ4EoHYz0CtrdxWkkEdM7dnomFifGEBWbdw==

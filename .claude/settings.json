@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(py -3 -c \":*)",
+      "Bash(where ngrok:*)",
+      "Bash(where npx:*)"
+    ]
+  }
+}

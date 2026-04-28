@@ -1,0 +1,19 @@
+{
+  "system_id": "yahalom",
+  "name_he": "יהלום",
+  "name_en": "Yahalom",
+  "description_he": "הפלטפורמה המרכזית לניהול הליכי רכש ותחרות בממשלה. כוללת הליך מקוצר (עד 100,000 ₪), מכרז ממוכן מהיר (עד 400,000 ₪) ותיבה דיגיטלית להגשת הצעות למכרזים פומביים.",
+  "status": "active",
+  "user_types": ["ספקים", "משרד"],
+  "system_url": "https://quickbid.gpa.gov.il",
+  "ministry_url": "https://g-quickbid.gpa.gov.il",
+  "support_email": "moked@mail.gov.il",
+  "support_phone": "1299",
+  "escalation_contacts": {
+    "technical": "מוקד יהלום: 1299 | moked@mail.gov.il",
+    "business": "מנהל מוצר יהלום",
+    "permissions": "shlomof@digital.gov.il",
+    "urgent": "מוקד חירום רכש: 1299"
+  },
+  "tabs": ["overview", "supplier", "ministry", "faults", "tools"]
+}

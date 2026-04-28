@@ -1,0 +1,66 @@
+[
+  {
+    "id": "yotam",
+    "name": "יותם",
+    "description": "מערכת לניהול ספקים ורכש ממשלתי",
+    "icon": "🏛️",
+    "status": "active",
+    "color": "#1a56db"
+  },
+  {
+    "id": "zira",
+    "name": "זירת האתגרים",
+    "description": "פלטפורמה לאתגרי חדשנות ממשלתיים",
+    "icon": "🚀",
+    "status": "coming_soon",
+    "color": "#7c3aed"
+  },
+  {
+    "id": "halich",
+    "name": "הליך הרכש",
+    "description": "ניהול תהליכי רכש מקצה לקצה",
+    "icon": "📝",
+    "status": "coming_soon",
+    "color": "#059669"
+  },
+  {
+    "id": "hasaada",
+    "name": "הסעדה",
+    "description": "ניהול חוזי הסעדה ממשלתיים",
+    "icon": "🍽️",
+    "status": "coming_soon",
+    "color": "#d97706"
+  },
+  {
+    "id": "yahalom",
+    "name": "יהלום",
+    "description": "הפלטפורמה המרכזית לניהול הליכי רכש ותחרות — הליך מקוצר, מכרז ממוכן מהיר ותיבה דיגיטלית",
+    "icon": "💎",
+    "status": "active",
+    "color": "#0891b2"
+  },
+  {
+    "id": "mirav",
+    "name": "מירב",
+    "description": "מערכת לניהול תיחורים דינאמיים מקוונים בזמן אמת",
+    "icon": "🛒",
+    "status": "active",
+    "color": "#dc2626"
+  },
+  {
+    "id": "tihhurim",
+    "name": "תיחורים",
+    "description": "ניהול הליכי תחרות ומכרזים",
+    "icon": "⚖️",
+    "status": "coming_soon",
+    "color": "#be185d"
+  },
+  {
+    "id": "catalog",
+    "name": "קטלוג",
+    "description": "קטלוג מוצרים ושירותים מאושרים לרכש",
+    "icon": "📚",
+    "status": "coming_soon",
+    "color": "#7c3aed"
+  }
+]

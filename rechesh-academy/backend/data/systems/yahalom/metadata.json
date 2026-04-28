@@ -1,0 +1,32 @@
+{
+  "system_id": "yahalom",
+  "name_he": "יהלום",
+  "name_en": "Yahalom",
+  "description_he": "פלטפורמה מרכזית לניהול הליכי רכש ותחרות ממשלתיים",
+  "status": "active",
+  "url": "https://quickbid.gpa.gov.il",
+  "user_types": ["ספק", "משרד"],
+  "modules": [
+    {
+      "id": "tieva",
+      "name_he": "תיבה דיגיטלית",
+      "description_he": "הגשת הצעות מאובטחת למכרזים פומביים"
+    },
+    {
+      "id": "memukan",
+      "name_he": "הליך ממוכן מהיר",
+      "description_he": "מכרז דיגיטלי לרכש עד 400,000 ₪"
+    },
+    {
+      "id": "mekutsar",
+      "name_he": "הליך מקוצר",
+      "description_he": "רכש מהיר עד 100,000 ₪"
+    }
+  ],
+  "escalation_contacts": {
+    "technical": "moked@mail.gov.il",
+    "identity_system": "1299",
+    "support_chat": "צ'אט אנושי באתר mr.gov.il"
+  },
+  "tabs": ["overview", "tieva", "mekutsar", "memukan", "registration", "faults"]
+}

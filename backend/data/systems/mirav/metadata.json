@@ -1,0 +1,14 @@
+{
+  "system_id": "mirav",
+  "name_he": "מירב",
+  "name_en": "Mirav",
+  "description_he": "מערכת לניהול תיחורים דינאמיים מקוונים בזמן אמת — מכירה פומבית הפוכה שבה ספקים מתחרים ומורידים מחיר זה מול זה.",
+  "status": "active",
+  "user_types": ["ספקים", "משרד"],
+  "escalation_contacts": {
+    "technical": "איש הקשר של המשרד הרוכש (מופיע בהזמנה)",
+    "business": "מנהל המכרז / עורך המכרז",
+    "permissions": "מינהל הרכש — טופס בקשת הרשאות"
+  },
+  "tabs": ["overview", "supplier", "ministry", "faults"]
+}

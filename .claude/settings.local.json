@@ -1,0 +1,44 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/inbal/Downloads/**)",
+      "Read(//c/Users/inbal/.claude/projects/c--Users-inbal-Documents-Projects-------------/memory/**)",
+      "Read(//c/Users/inbal/.claude/projects/**)",
+      "Read(//c/Users/inbal/**)",
+      "Bash(find c:/Users/inbal/ -name *.md -path *skills*)",
+      "Bash(npx skills:*)",
+      "Bash(cmd.exe /c \"where node 2>&1 && where npx 2>&1\")",
+      "Bash(cmd.exe /c \"node --version 2>&1 & npx --version 2>&1\")",
+      "Bash(find c:/Users/inbal/.claude/ -name *.md -not -path */plugins/* -not -path */projects/*)",
+      "Bash(xargs grep:*)",
+      "Bash(curl -s \"https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md\")",
+      "Bash(curl -s \"https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/LICENSE.txt\")",
+      "Bash(cmd.exe /c \"python --version 2>&1 & py --version 2>&1\")",
+      "Bash(cmd.exe /c \"python3 --version 2>&1\")",
+      "Bash(cmd.exe /c \"py -3 --version 2>&1\")",
+      "Bash(cmd.exe /c \"where python 2>&1 & where python3 2>&1 & where py 2>&1\")",
+      "Bash(cmd.exe /c \"winget --version 2>&1\")",
+      "Bash(powershell.exe -Command \"winget --version\")",
+      "Bash(powershell.exe -Command \"winget install Python.Python.3.11 --silent --accept-package-agreements --accept-source-agreements 2>&1\")",
+      "Bash(powershell.exe -Command \"winget install OpenJS.NodeJS.LTS --silent --accept-package-agreements --accept-source-agreements 2>&1\")",
+      "Bash(powershell.exe -Command \"Invoke-WebRequest -Uri ''http://localhost:8000/health'' -UseBasicParsing 2>&1 | Select-Object -ExpandProperty Content\")",
+      "Bash(cmd.exe /c \"for %I in \\(\"\"c:\\\\Users\\\\inbal\\\\Documents\\\\Projects\\\\אקדמיית-הרכש\\\\backend\"\"\\) do echo %~sI\")",
+      "Bash(cmd.exe /c 'dir /x c:\\\\Users\\\\inbal\\\\Documents\\\\Projects')",
+      "Bash(powershell.exe -Command \"Get-Item ''c:\\\\Users\\\\inbal\\\\Documents\\\\Projects\\\\*'' | Select-Object FullName, Name\")",
+      "Bash(powershell.exe -Command \":*)",
+      "Bash(powershell.exe -Command \"[System.Environment]::GetEnvironmentVariable\\(''ANTHROPIC_API_KEY'', ''User''\\) | Select-Object -First 1\")",
+      "Bash(powershell.exe -Command \"[System.Environment]::GetEnvironmentVariable\\(''ANTHROPIC_API_KEY'', ''Machine''\\) | Select-Object -First 1\")",
+      "Bash(where vercel:*)",
+      "Bash(npm install:*)",
+      "Bash(find /c/Users/inbal/Documents/Projects/אקדמיית-הרכש/frontend -maxdepth 1 -name *.json -o -name *.config.*)",
+      "Bash(find /c/Users/inbal/Documents/Projects/אקדמיית-הרכש/frontend/src -name *.tsx)",
+      "Bash(find /c/Users/inbal/Documents/Projects/אקדמיית-הרכש/frontend/src -name *.tsx -o -name *.ts -o -name *.css)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\inbal\\.claude\\projects\\c--Users-inbal-Documents-Projects-------------\\memory",
+      "c:\\Users\\inbal\\.claude\\projects\\C--Users-inbal",
+      "c:\\Users\\inbal\\.claude\\plugins\\cache\\anthropics-skills\\frontend-design",
+      "c:\\Users\\inbal\\.claude\\plugins"
+    ]
+  }
+}
