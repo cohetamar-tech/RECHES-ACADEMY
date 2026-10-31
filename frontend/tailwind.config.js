@@ -39,5 +39,5 @@ module.exports = {
       },
     },
   },
-  plugins: [require('tailwindcss-rtl')],
+  plugins: [require('./rtl-plugin-compat')],
 };

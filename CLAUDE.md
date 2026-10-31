@@ -49,3 +49,45 @@
 - הפרויקט מיועד לפיילוט — SQLite מספיק לשלב זה
 - תוכן תיקיית `יותם/` צריך להיטמע ל-knowledge base של הסוכן
 - RTL מלא — כל הטקסטים בעברית
+
+---
+
+## חוקי עבודה — לקרוא לפני כל פגישה
+
+### פרוטוקול פתיחה — Claude שואל תמיד:
+1. מה הסקופ הסגור של הפגישה?
+2. האם יש קבצי מקור (PPTX/PDF/DOCX) שלא שיתפת?
+3. יש screenshot/דוגמה ויזואלית?
+4. מהי הגדרת "סיים"?
+
+### ארכיטקטורת Frontend — סטנדרט מחייב
+
+**4 מערכות:** Yotam | Yahalom | Tichur | Mirav
+**3 טאבים לכל:** הכרות (overview) | תקלות (faults) | כניסה (login)
+**2 סוגי משתמשים:** משרד | ספק
+
+**כשמשנים טאב במערכת אחת → לבדוק ולתקן את אותו הטאב בכל 4 המערכות.**
+
+### OverviewTab — תבנית מחייבת
+- Accordion סגור כברירת מחדל (`openId = null`)
+- כרטיסים ממוספרים עם numbered badge כחול-סגול
+- תוכן מורחב: concept + images[] (clickable) + steps[] + dont[] (שים לב)
+- תמיכה בשני סוגי משתמשים: `userType === 'משרד' ? ministryModules : supplierModules`
+
+### FaultsTab — תבנית מחייבת
+- חיפוש חופשי + accordion
+- category badge + title + concept preview
+- תוכן: steps[] ordered list + dont[] troubleshoot box
+
+### Pipeline תוכן — סדר חובה
+1. קבל קבצי מקור (לפני הכל)
+2. נתח פערים (קיים vs חסר)
+3. עדכן JSON: structure + content + images[] ביחד
+4. חלץ תמונות → `/public/kb/[system]-images/`
+5. עדכן ContentViewer + בדיקת consistency
+
+### כללי תוכן
+- **אסור להמציא** — רק מה שסופק
+- images[]: נתיבים `"/kb/[system]-images/[name].png"`
+- תמונות: min 500×300px, MD5 dedup (filter >2 appearances = template)
+- Script עם עברית: לכתוב לקובץ .py, אסור `python -c "...עברית..."`

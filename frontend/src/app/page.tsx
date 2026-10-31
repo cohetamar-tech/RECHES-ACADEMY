@@ -17,6 +17,9 @@ export default function Home() {
   const [selectedSystem, setSelectedSystem] = useState<SystemItem | null>(null);
   const [initialTab, setInitialTab] = useState<'overview' | 'faults' | 'login'>('overview');
   const [searchQuery, setSearchQuery] = useState('');
+  const [initialModuleId, setInitialModuleId] = useState<string | undefined>(undefined);
+  const [initialStepNumber, setInitialStepNumber] = useState<number | undefined>(undefined);
+  const [initialSectionIndex, setInitialSectionIndex] = useState<number | undefined>(undefined);
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
@@ -30,6 +33,10 @@ export default function Home() {
   const handleSystemSelect = (system: SystemItem) => {
     setSelectedSystem(system);
     setInitialTab('overview');
+    setInitialModuleId(undefined);
+    setInitialStepNumber(undefined);
+    setInitialSectionIndex(undefined);
+    setContentBackView('systems');
     setView('content');
   };
 
@@ -38,11 +45,17 @@ export default function Home() {
     setView('search');
   };
 
+  const [contentBackView, setContentBackView] = useState<'systems' | 'search'>('systems');
+
   const handleSearchNavigate = (result: SearchResult) => {
     const system = SYSTEMS.find((s) => s.id === result.systemId);
     if (system) {
       setSelectedSystem(system);
       setInitialTab(result.tab);
+      setInitialModuleId(result.moduleId);
+      setInitialStepNumber(result.stepNumber);
+      setInitialSectionIndex(result.sectionIndex);
+      setContentBackView('search');
       setView('content');
     }
   };
@@ -107,25 +120,38 @@ export default function Home() {
           </>
         )}
         {view === 'search' && (
-          <SearchResults
-            query={searchQuery}
-            onNavigate={handleSearchNavigate}
-            onBack={() => setView('role')}
-          />
+          <>
+            <div className="mb-6 fade-in-up max-w-3xl mx-auto w-full">
+              <SearchBar onSearch={handleSearch} initialQuery={searchQuery} />
+            </div>
+            <SearchResults
+              query={searchQuery}
+              onNavigate={handleSearchNavigate}
+              onBack={() => setView('role')}
+            />
+          </>
         )}
         {view === 'systems' && (
-          <SystemsGrid
-            userType={userType}
-            onSelect={handleSystemSelect}
-            onBack={() => setView('role')}
-          />
+          <>
+            <div className="mb-6 fade-in-up">
+              <SearchBar onSearch={handleSearch} />
+            </div>
+            <SystemsGrid
+              userType={userType}
+              onSelect={handleSystemSelect}
+              onBack={() => setView('role')}
+            />
+          </>
         )}
         {view === 'content' && selectedSystem && (
           <ContentViewer
             system={selectedSystem}
             userType={userType}
-            onBack={() => setView('systems')}
+            onBack={() => setView(contentBackView)}
             initialTab={initialTab}
+            initialModuleId={initialModuleId}
+            initialStepNumber={initialStepNumber}
+            initialSectionIndex={initialSectionIndex}
           />
         )}
       </main>

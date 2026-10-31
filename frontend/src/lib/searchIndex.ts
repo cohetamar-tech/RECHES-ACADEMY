@@ -4,6 +4,26 @@ import {
   yotamLoginSteps,
   yotamLoginIssues,
 } from './yotamData';
+import {
+  yahalomOverview,
+  yahalomFaults,
+  yahalomLoginSteps,
+  yahalomLoginIssues,
+} from './yahalomData';
+
+// Extract all text from a wizard step's postContent
+function extractPostContentText(postContent: any[]): string {
+  if (!postContent) return '';
+  return postContent.map((item: any) => {
+    if (item.type === 'text') return item.text;
+    if (item.type === 'table') return item.rows.flat().join(' ');
+    if (item.type === 'line') return item.parts?.map((p: any) => p.text || p.bold || '').join(' ') || '';
+    if (item.type === 'bullets') return item.items?.join(' ') || '';
+    if (item.type === 'important') return item.text || '';
+    if (item.type === 'tip') return item.lines?.map((l: any) => l.parts?.map((p: any) => p.text || '').join('')).join(' ') || '';
+    return '';
+  }).join(' ');
+}
 
 export interface SearchResult {
   id: string;
@@ -11,7 +31,11 @@ export interface SearchResult {
   snippet: string;
   systemId: string;
   tab: 'overview' | 'faults' | 'login';
-  label: string; // section label e.g. "הכרת המערכת"
+  label: string;
+  moduleId?: string;
+  stepNumber?: number;
+  sectionIndex?: number;
+  faultId?: string;
 }
 
 const ALL_RESULTS: SearchResult[] = [
@@ -87,12 +111,81 @@ const ALL_RESULTS: SearchResult[] = [
     tab: 'login' as const,
     label: 'כניסה למערכת',
   })),
-  // Login issues
+  // Login issues — yotam
   ...yotamLoginIssues.map((issue, i) => ({
     id: `login-issue-${i}`,
     title: `בעיית כניסה — ${issue.symptom}`,
     snippet: issue.fix,
     systemId: 'yotam',
+    tab: 'login' as const,
+    label: 'בעיות כניסה',
+  })),
+
+  // ── Yahalom ────────────────────────────────────────────────────────────────
+  // Modules — sections + wizardSteps
+  ...yahalomOverview.modules.flatMap((mod: any) => {
+    const results: SearchResult[] = [];
+    // sections
+    (mod.sections || []).forEach((sec: any, i: number) => {
+      results.push({
+        id: `yahalom-mod-${mod.id}-sec-${i}`,
+        title: `${mod.title} — ${sec.title}`,
+        snippet: [sec.content, sec.list?.join(' '), sec.important, sec.tips?.join(' ')].filter(Boolean).join(' '),
+        systemId: 'yahalom',
+        tab: 'overview',
+        label: mod.title,
+        moduleId: mod.id,
+        sectionIndex: i,
+      });
+    });
+    // wizardSteps
+    (mod.wizardSteps || []).forEach((step: any) => {
+      const deep = [
+        step.description,
+        step.notes?.join(' '),
+        step.note,
+        step.tip,
+        extractPostContentText(step.postContent),
+      ].filter(Boolean).join(' ');
+      results.push({
+        id: `yahalom-mod-${mod.id}-step-${step.number}`,
+        title: `${mod.title} — שלב ${step.number}: ${step.name}`,
+        snippet: deep,
+        systemId: 'yahalom',
+        tab: 'overview',
+        label: mod.title,
+        moduleId: mod.id,
+        stepNumber: step.number,
+      });
+    });
+    return results;
+  }),
+
+  // Faults — yahalom
+  ...yahalomFaults.map((f: any) => ({
+    id: `yahalom-fault-${f.id}`,
+    title: f.title,
+    snippet: [f.concept, f.steps?.join(' '), f.keywords?.join(' ')].filter(Boolean).join(' '),
+    systemId: 'yahalom',
+    tab: 'faults' as const,
+    label: 'תקלות נפוצות',
+  })),
+
+  // Login — yahalom
+  ...yahalomLoginSteps.map((s: any, i: number) => ({
+    id: `yahalom-login-step-${i}`,
+    title: `כניסה ליהלום — ${s.title}`,
+    snippet: s.body + (s.note ? ` ${s.note}` : ''),
+    systemId: 'yahalom',
+    tab: 'login' as const,
+    label: 'כניסה למערכת',
+  })),
+
+  ...yahalomLoginIssues.map((issue: any, i: number) => ({
+    id: `yahalom-login-issue-${i}`,
+    title: `בעיית כניסה ליהלום — ${issue.symptom}`,
+    snippet: issue.fix,
+    systemId: 'yahalom',
     tab: 'login' as const,
     label: 'בעיות כניסה',
   })),

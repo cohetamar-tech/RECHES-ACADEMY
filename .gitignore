@@ -1,1 +1,20 @@
-node_modules/ 
+node_modules/
+.next/
+__pycache__/
+*.pyc
+backend/.env
+.env
+~$*
+
+# Source materials and presentations - local only (public repo)
+*מקורות/
+ארכיטקטורה-ואיפיון/
+*.pptx
+מצגת-*
+/*.pdf
+brochure-template.html
+create_pptx.py
+embed_font.py
+tapir_*
+tapir_images/
+frontend/out.zip

@@ -46,15 +46,6 @@ export const SYSTEMS: SystemItem[] = [
     gradient: 'from-indigo-400 to-purple-500',
   },
   {
-    id: 'tichur',
-    name: 'מערכת תיחורים דיגיטלית',
-    description: 'ניהול הליכי תיחור בין ספקים זכיינים',
-    Icon: ArrowLeftRight,
-    from: '#34d399', to: '#10b981',
-    accentColor: '#059669', glowColor: 'rgba(16,185,129,0.15)',
-    gradient: 'from-emerald-400 to-teal-500',
-  },
-  {
     id: 'mirav',
     name: 'מערכת מירב',
     description: 'ניהול ומעקב רכש ממשלתי מרכזי',
@@ -62,6 +53,15 @@ export const SYSTEMS: SystemItem[] = [
     from: '#64748b', to: '#1e293b',
     accentColor: '#334155', glowColor: 'rgba(71,85,105,0.15)',
     gradient: 'from-slate-500 to-slate-800',
+  },
+  {
+    id: 'tichur',
+    name: 'מערכת תיחורים דיגיטלית',
+    description: 'ניהול הליכי תיחור בין ספקים זכיינים',
+    Icon: ArrowLeftRight,
+    from: '#34d399', to: '#10b981',
+    accentColor: '#059669', glowColor: 'rgba(16,185,129,0.15)',
+    gradient: 'from-emerald-400 to-teal-500',
   },
   {
     id: 'hasada',

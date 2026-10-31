@@ -28,7 +28,9 @@ app = FastAPI(
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000", "http://127.0.0.1:3000"],
+    # ALLOWED_ORIGINS: רשימה מופרדת בפסיקים של כתובות frontend נוספות (למשל כתובת Vercel)
+    allow_origins=["http://localhost:3000", "http://127.0.0.1:3000"]
+    + [o.strip() for o in os.getenv("ALLOWED_ORIGINS", "").split(",") if o.strip()],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

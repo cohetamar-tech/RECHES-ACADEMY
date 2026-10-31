@@ -26,7 +26,7 @@ export default function SystemsView({ userType, onSystemSelect, onBack }: Props)
   const [systems, setSystems] = useState<System[]>([]);
 
   useEffect(() => {
-    fetch('http://localhost:8000/api/systems')
+    fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000'}/api/systems`)
       .then(r => r.json())
       .then(d => setSystems(d.systems || []))
       .catch(() => {

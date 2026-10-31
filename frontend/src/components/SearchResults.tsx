@@ -1,6 +1,13 @@
 'use client';
 import { search, highlight, type SearchResult } from '@/lib/searchIndex';
 
+const SYSTEM_NAMES: Record<string, string> = {
+  yotam: 'יות"ם',
+  yahalom: 'יהלום',
+  mirav: 'מירב',
+  tichur: 'תיכור',
+};
+
 interface Props {
   query: string;
   onNavigate: (result: SearchResult) => void;
@@ -35,7 +42,7 @@ export default function SearchResults({ query, onNavigate, onBack }: Props) {
           <span className="group-hover:translate-x-0.5 transition-transform inline-block">→</span>
           חזרה
         </button>
-        <p className="text-white/70 text-sm font-semibold">
+        <p className="text-slate-700 text-sm font-semibold bg-white/60 px-3 py-1 rounded-full">
           {results.length > 0
             ? `${results.length} תוצאות עבור "${query}"`
             : `לא נמצאו תוצאות עבור "${query}"`}
@@ -45,9 +52,9 @@ export default function SearchResults({ query, onNavigate, onBack }: Props) {
       {/* Results */}
       {results.length === 0 ? (
         <div className="flex flex-col items-center justify-center py-20 text-center">
-          <div className="w-16 h-16 rounded-2xl bg-white/10 flex items-center justify-center mb-5 text-2xl">🔍</div>
-          <p className="text-white font-bold text-lg mb-1">לא נמצאו תוצאות</p>
-          <p className="text-white/60 text-sm">נסי מילה אחרת או חיפוש קצר יותר</p>
+          <div className="w-16 h-16 rounded-2xl bg-slate-200 flex items-center justify-center mb-5 text-2xl">🔍</div>
+          <p className="text-slate-800 font-bold text-lg mb-1">לא נמצאו תוצאות</p>
+          <p className="text-slate-500 text-sm">נסי מילה אחרת או חיפוש קצר יותר</p>
         </div>
       ) : (
         <div className="space-y-3">
@@ -67,6 +74,9 @@ export default function SearchResults({ query, onNavigate, onBack }: Props) {
                   </p>
                 </div>
                 <div className="flex flex-col items-end gap-2 flex-shrink-0">
+                  <span className="text-[10px] font-bold bg-indigo-50 text-indigo-600 border border-indigo-100 px-2 py-0.5 rounded-full">
+                    {SYSTEM_NAMES[r.systemId] ?? r.systemId}
+                  </span>
                   <span className="text-[10px] font-bold bg-cyan-50 text-cyan-600 border border-cyan-100 px-2 py-0.5 rounded-full">
                     {r.label}
                   </span>

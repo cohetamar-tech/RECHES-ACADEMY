@@ -4,10 +4,11 @@ import { Search } from 'lucide-react';
 
 interface Props {
   onSearch: (query: string) => void;
+  initialQuery?: string;
 }
 
-export default function SearchBar({ onSearch }: Props) {
-  const [query, setQuery] = useState('');
+export default function SearchBar({ onSearch, initialQuery = '' }: Props) {
+  const [query, setQuery] = useState(initialQuery);
 
   const handleSubmit = () => {
     if (query.trim()) onSearch(query.trim());

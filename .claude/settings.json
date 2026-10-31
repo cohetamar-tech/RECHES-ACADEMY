@@ -3,7 +3,21 @@
     "allow": [
       "Bash(py -3 -c \":*)",
       "Bash(where ngrok:*)",
-      "Bash(where npx:*)"
+      "Bash(where npx:*)",
+      "Bash(python3 -c \":*)",
+      "Bash(python -c \"import pptx; print\\(''pptx version:'', pptx.__version__\\)\")",
+      "Bash(powershell Compress-Archive -Path out -DestinationPath out.zip -Force)",
+      "Bash(start \"\" \"c:\\\\Users\\\\inbal\\\\Documents\\\\Projects\\\\אקדמיית-הרכש\\\\brochure-template.html\")",
+      "Bash(python -c \"import base64; data=open\\(r''C:\\\\Users\\\\inbal\\\\Downloads\\\\Screenshot 2026-07-13 100445.png'',''rb''\\).read\\(\\); print\\(base64.b64encode\\(data\\).decode\\(\\)\\)\")",
+      "Bash(python -c \":*)",
+      "Read(//c/Program Files \\(x86\\)/Microsoft/Edge/Application/**)",
+      "Read(//c/Program Files/Google/Chrome/Application/**)",
+      "Bash(\"C:\\\\Program Files \\(x86\\)\\\\Microsoft\\\\Edge\\\\Application\\\\msedge.exe\" --headless --disable-gpu --print-to-pdf=\"c:\\\\Users\\\\inbal\\\\Documents\\\\Projects\\\\אקדמיית-הרכש\\\\brochure.pdf\" \"c:\\\\Users\\\\inbal\\\\Documents\\\\Projects\\\\אקדמיית-הרכש\\\\brochure-template.html\")",
+      "Bash(echo \"Exit: $?\")",
+      "Bash(python -c \"import urllib.request; print\\(''ok''\\)\")",
+      "Bash(python embed_font.py)",
+      "Bash(vercel deploy:*)",
+      "Bash(find c:/Users/inbal/Downloads 'c:/Users/inbal/Documents/Projects/אקדמיית-הרכש/יהלום מקורות' -iname *איכות* -o -iname *richvi* -o -iname *quality*)"
     ]
   }
 }

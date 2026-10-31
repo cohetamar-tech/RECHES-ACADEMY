@@ -32,7 +32,12 @@
       "Bash(npm install:*)",
       "Bash(find /c/Users/inbal/Documents/Projects/אקדמיית-הרכש/frontend -maxdepth 1 -name *.json -o -name *.config.*)",
       "Bash(find /c/Users/inbal/Documents/Projects/אקדמיית-הרכש/frontend/src -name *.tsx)",
-      "Bash(find /c/Users/inbal/Documents/Projects/אקדמיית-הרכש/frontend/src -name *.tsx -o -name *.ts -o -name *.css)"
+      "Bash(find /c/Users/inbal/Documents/Projects/אקדמיית-הרכש/frontend/src -name *.tsx -o -name *.ts -o -name *.css)",
+      "Bash(python -c \":*)",
+      "Bash(python update_mirav.py)",
+      "Bash(python -c \"import json; d=json.load\\(open\\(''c:/Users/inbal/Documents/Projects/אקדמיית-הרכש/frontend/public/kb/mirav.json'',encoding=''utf-8''\\)\\); [print\\(m[''id''],''—'',m[''kbTitle'']\\) for m in d[''modules'']]\")",
+      "Bash(del \"c:\\\\Users\\\\inbal\\\\Documents\\\\Projects\\\\אקדמיית-הרכש\\\\update_mirav.py\")",
+      "Bash(python add_mirav_images.py)"
     ],
     "additionalDirectories": [
       "c:\\Users\\inbal\\.claude\\projects\\c--Users-inbal-Documents-Projects-------------\\memory",
